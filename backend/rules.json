@@ -1,234 +1,3893 @@
 {
-  "rules": [
-    {"id": "R01", "if": ["co_thit_ga", "co_gung"], "then": "Gà kho gừng", 
-     "recipe": "Ướp thịt gà với gừng, tỏi, nước mắm, đường. Kho nhỏ lửa cho đến khi gà thấm và nước sệt lại.",
-     "video": "https://www.youtube.com/watch?v=xFzQdCIrgko"},
-    {"id": "R02", "if": ["co_thit_ga", "co_sa"], "then": "Gà xào sả ớt",
-     "recipe": "Thịt gà ướp với sả, ớt, tiêu. Phi thơm tỏi, xào gà chín vàng, nêm nước mắm vừa ăn.",
-     "video": "http://www.youtube.com/watch?v=gUyUHPTDaTA"},
-    {"id": "R03", "if": ["co_thit_ga", "co_hanh_tay"], "then": "Gà xào hành tây",
-     "recipe": "Thịt gà thái mỏng, xào săn rồi cho hành tây vào đảo nhanh tay, nêm gia vị vừa miệng.",
-     "video": "http://www.youtube.com/watch?v=ZvhjvDxDvPc"},
-    {"id": "R04", "if": ["co_thit_ga", "co_ot", "co_toi"], "then": "Gà chiên nước mắm",
-     "recipe": "Chiên gà vàng giòn, làm nước mắm tỏi ớt đường, cho gà vào đảo đều cho thấm.",
-     "video": "http://www.youtube.com/watch?v=rK-G9-jF_1w"},
-    {"id": "R05", "if": ["co_thit_ga", "co_nghe"], "then": "Gà rang nghệ",
-     "recipe": "Ướp gà với nghệ, tỏi, tiêu. Rang trên chảo nhỏ lửa đến khi gà chín vàng và thơm.",
-     "video": "http://www.youtube.com/watch?v=jW_n6iFh-jM"},
-
-    {"id": "R06", "if": ["co_thit_lon", "co_mam_tom"], "then": "Thịt lợn rang mắm tôm",
-     "recipe": "Phi thơm hành, cho thịt vào rang vàng, thêm mắm tôm và đường, đảo đều cho săn.",
-     "video": "http://www.youtube.com/watch?v=rGk-g22X5_A"},
-    {"id": "R07", "if": ["co_thit_lon", "co_hanh_tay"], "then": "Thịt lợn xào hành tây",
-     "recipe": "Thịt lợn thái lát, ướp gia vị, xào với hành tây cho dậy mùi thơm và mềm.",
-     "video": "http://www.youtube.com/watch?v=u1jV70u150k"},
-    {"id": "R08", "if": ["co_thit_lon", "co_ot"], "then": "Thịt lợn xào ớt chuông",
-     "recipe": "Thịt lợn ướp tiêu, tỏi, xào chín rồi cho ớt chuông vào đảo thêm 2 phút.",
-     "video": "http://www.youtube.com/watch?v=3-17RkXj-zQ"},
-    {"id": "R09", "if": ["co_thit_lon", "co_mam", "co_duong"], "then": "Thịt kho tàu",
-     "recipe": "Thịt cắt khối, ướp nước mắm, đường, tiêu, kho nhỏ lửa đến khi thịt mềm và nước sánh.",
-     "video": "http://www.youtube.com/watch?v=z8Xy4P4e2eY"},
-    {"id": "R10", "if": ["co_thit_lon", "co_ca_ri"], "then": "Cà ri heo",
-     "recipe": "Ướp thịt với bột cà ri, khoai, nước cốt dừa, nấu cho đến khi thịt mềm và sệt lại.",
-     "video": "http://www.youtube.com/watch?v=gT5D3Dq233s"},
-
-    {"id": "R11", "if": ["co_thit_bo", "co_hanh_tay"], "then": "Bò xào hành tây",
-     "recipe": "Thịt bò ướp dầu hào, tiêu. Xào lửa lớn nhanh tay với hành tây để bò mềm, thơm."},
-    {"id": "R12", "if": ["co_thit_bo", "co_tieu_den"], "then": "Bò lúc lắc",
-     "recipe": "Thịt bò cắt vuông, ướp tiêu, nước tương. Xào nhanh tay, ăn kèm khoai tây chiên."},
-    {"id": "R13", "if": ["co_thit_bo", "co_ot", "co_toi"], "then": "Bò xào ớt tỏi",
-     "recipe": "Phi tỏi thơm, cho bò vào đảo nhanh, thêm ớt, nêm nước tương và tiêu cho vừa."},
-    {"id": "R14", "if": ["co_thit_bo", "co_ca_ri"], "then": "Bò nấu cà ri",
-     "recipe": "Thịt bò ninh mềm với khoai, cà rốt, bột cà ri và nước cốt dừa, ăn kèm bánh mì."},
-    {"id": "R15", "if": ["co_thit_bo", "co_rau_que"], "then": "Bò xào rau quế",
-     "recipe": "Xào bò với rau quế, thêm ít tỏi, nước tương. Dậy mùi thơm đặc trưng của rau quế."},
-
-    {"id": "R16", "if": ["co_tom", "co_toi", "co_bo"], "then": "Tôm nướng bơ tỏi",
-     "recipe": "Trộn bơ tỏi với muối tiêu, phết lên tôm, nướng 10 phút cho chín vàng thơm."},
-    {"id": "R17", "if": ["co_tom", "co_ot", "co_toi"], "then": "Tôm rang me",
-     "recipe": "Chiên tôm vàng, cho sốt me, đường, ớt vào đảo đều cho sánh lại."},
-    {"id": "R18", "if": ["co_tom", "co_thit_lon", "co_trung"], "then": "Nem rán",
-     "recipe": "Trộn tôm, thịt, trứng, miến, nấm, cuốn bánh đa nem, chiên vàng giòn."},
-    {"id": "R19", "if": ["co_tom", "co_gao", "co_trung"], "then": "Cơm chiên tôm",
-     "recipe": "Xào trứng, cho cơm nguội, tôm, hành vào đảo đều, nêm nước mắm, tiêu."},
-    {"id": "R20", "if": ["co_tom", "co_dua"], "then": "Tôm kho nước dừa",
-     "recipe": "Kho tôm với nước dừa, đường, nước mắm đến khi tôm chín, nước sánh lại."},
-
-    {"id": "R21", "if": ["co_muc", "co_toi", "co_ot"], "then": "Mực xào tỏi ớt",
-     "recipe": "Xào mực với tỏi, ớt, hành tây, thêm chút nước mắm cho vừa ăn."},
-    {"id": "R22", "if": ["co_muc", "co_ca_chua", "co_hanh_tay"], "then": "Mực xào chua ngọt",
-     "recipe": "Xào mực với cà chua, hành tây, thêm đường và giấm cho vị chua ngọt dịu."},
-    {"id": "R23", "if": ["co_muc", "co_rau_thom"], "then": "Gỏi mực",
-     "recipe": "Luộc mực chín, cắt lát, trộn với rau thơm, chanh, đường, nước mắm pha chua ngọt."},
-    {"id": "R24", "if": ["co_muc", "co_gao"], "then": "Cơm chiên mực",
-     "recipe": "Cơm nguội xào với mực, trứng, hành, nêm nước mắm và tiêu cho vừa."},
-    {"id": "R25", "if": ["co_muc", "co_me"], "then": "Mực nướng sa tế",
-     "recipe": "Ướp mực với sa tế, nướng than hoặc chiên áp chảo đến khi chín vàng thơm."},
-
-    {"id": "R26", "if": ["co_ca", "co_ca_chua"], "then": "Canh chua cá",
-     "recipe": "Nấu nước sôi với cà chua, thơm, me, cho cá vào, nêm mắm muối, thêm rau thơm."},
-    {"id": "R27", "if": ["co_ca", "co_dua"], "then": "Cá kho tộ",
-     "recipe": "Kho cá với nước dừa, tiêu, đường, nước mắm, đun nhỏ lửa cho sệt nước."},
-    {"id": "R28", "if": ["co_ca", "co_muoi"], "then": "Cá nướng muối ớt",
-     "recipe": "Ướp cá với muối, ớt băm, nướng trên than cho da giòn và thơm."},
-    {"id": "R29", "if": ["co_ca", "co_mam"], "then": "Cá chiên mắm",
-     "recipe": "Chiên cá giòn, pha nước mắm tỏi ớt, rưới đều lên cá, đun nhỏ lửa cho thấm."},
-    {"id": "R30", "if": ["co_ca", "co_ot", "co_toi"], "then": "Cá xào ớt tỏi",
-     "recipe": "Phi tỏi, cho cá cắt khúc vào xào, thêm ớt và nước mắm, đảo đều đến chín."},
-
-    {"id": "R31", "if": ["co_cua", "co_gach_cua", "co_gao"], "then": "Bún riêu cua",
-     "recipe": "Giã cua, lọc nước, nấu với cà chua, hành phi, đậu phụ, nêm mắm, ăn với bún."},
-    {"id": "R32", "if": ["co_cua", "co_tom"], "then": "Lẩu hải sản",
-     "recipe": "Nấu nước dùng với xương, thêm tôm, cua, mực, rau, nấm, nêm vừa ăn."},
-    {"id": "R33", "if": ["co_cua", "co_dua"], "then": "Cua rang me",
-     "recipe": "Chiên cua sơ, làm nước me chua ngọt, cho cua vào đảo cho sánh lại."},
-    {"id": "R34", "if": ["co_cua", "co_ot"], "then": "Cua rang muối",
-     "recipe": "Rang cua với muối ớt, bột ngọt, tiêu đến khi lớp muối khô và thấm đều."},
-    {"id": "R35", "if": ["co_cua", "co_trung"], "then": "Cua hấp trứng",
-     "recipe": "Đặt trứng lên cua, hấp chín vừa tới, chấm muối tiêu chanh."},
-
-    {"id": "R36", "if": ["co_trung", "co_ca_chua"], "then": "Trứng sốt cà chua", 
-     "recipe": "Đánh trứng, xào cà chua với hành, cho trứng vào đảo đều cho chín vàng."},
-    {"id": "R37", "if": ["co_trung", "co_ot"], "then": "Trứng chiên ớt chuông",
-     "recipe": "Đánh trứng, trộn ớt chuông, rán trên chảo nhỏ lửa cho vàng đều hai mặt."},
-    {"id": "R38", "if": ["co_trung", "co_hanh"], "then": "Trứng chiên hành",
-     "recipe": "Đánh trứng với hành, nêm mắm tiêu, chiên chín vàng thơm."},
-    {"id": "R39", "if": ["co_trung", "co_toi", "co_com"], "then": "Cơm chiên trứng",
-     "recipe": "Phi tỏi, cho cơm nguội và trứng vào đảo nhanh, nêm nước mắm, tiêu, hành lá."},
-    {"id": "R40", "if": ["co_trung", "co_banh_my"], "then": "Bánh mì trứng ốp la",
-     "recipe": "Ốp trứng trên chảo dầu nhỏ, ăn kèm bánh mì, dưa leo, tương ớt."},
-
-    {"id": "R41", "if": ["co_rau_muong", "co_toi"], "then": "Rau muống xào tỏi",
-     "recipe": "Luộc sơ rau, phi tỏi, xào nhanh tay cho xanh giòn, nêm nước mắm vừa ăn."},
-    {"id": "R42", "if": ["co_rau_denh", "co_toi"], "then": "Rau dền luộc",
-     "recipe": "Đun sôi nước, cho rau dền vào luộc chín, chấm nước mắm tỏi ớt."},
-    {"id": "R43", "if": ["co_rau_ngot", "co_tom"], "then": "Canh rau ngót nấu tôm",
-     "recipe": "Xào tôm, cho nước vào đun sôi, thêm rau ngót, nêm muối, bột ngọt vừa miệng."},
-    {"id": "R44", "if": ["co_mong_to", "co_thit_bo"], "then": "Canh mồng tơi thịt bò",
-     "recipe": "Xào thịt bò, thêm nước, cho rau mồng tơi vào, nấu chín mềm."},
-    {"id": "R45", "if": ["co_bi_do", "co_thit_lon"], "then": "Canh bí đỏ nấu thịt",
-     "recipe": "Nấu thịt băm với nước, cho bí đỏ vào, nêm muối, hành, tiêu cho vừa ăn."},
-
-    {"id": "R46", "if": ["co_gao", "co_tom"], "then": "Cháo tôm",
-     "recipe": "Ninh gạo, cho tôm băm vào, nêm mắm muối, thêm hành ngò khi ăn nóng."},
-    {"id": "R47", "if": ["co_gao", "co_thit_ga"], "then": "Cháo gà",
-     "recipe": "Luộc gà, xé nhỏ, ninh cháo bằng nước luộc, thêm gừng, hành, tiêu."},
-    {"id": "R48", "if": ["co_gao", "co_ca"], "then": "Cháo cá",
-     "recipe": "Luộc cá, lọc xương, cho thịt cá vào nấu với cháo trắng, nêm hành, tiêu."},
-    {"id": "R49", "if": ["co_gao", "co_bo"], "then": "Cháo bò",
-     "recipe": "Ninh cháo loãng, cho thịt bò băm ướp gừng vào, khuấy đều cho chín."},
-    {"id": "R50", "if": ["co_gao", "co_cua"], "then": "Cháo cua",
-     "recipe": "Luộc cua, gỡ thịt, cho vào cháo nấu chín, nêm mắm, hành lá cho thơm."},
-
-    {"id": "R51", "if": ["co_banh_pho", "co_bo"], "then": "Phở bò",
-     "recipe": "Hầm xương bò lấy nước dùng, chần bánh phở, thêm thịt bò tái, hành, tiêu."},
-    {"id": "R52", "if": ["co_banh_pho", "co_ga"], "then": "Phở gà",
-     "recipe": "Luộc gà, lọc thịt, nấu nước dùng trong, chần bánh phở, thêm thịt gà, hành lá."},
-    {"id": "R53", "if": ["co_bun", "co_ca"], "then": "Bún cá",
-     "recipe": "Chiên cá, nấu nước dùng với cà chua, cho bún, cá, hành rau vào tô."},
-    {"id": "R54", "if": ["co_bun", "co_bo"], "then": "Bún bò Huế",
-     "recipe": "Nấu nước dùng với xương bò, sả, mắm ruốc, thêm chả, thịt bò, bún."},
-    {"id": "R55", "if": ["co_bun", "co_mam_tom"], "then": "Bún đậu mắm tôm",
-     "recipe": "Chiên đậu, luộc bún, bày với thịt, nem, chấm mắm tôm pha chanh ớt."},
-
-    {"id": "R56", "if": ["co_mi", "co_bo"], "then": "Mì xào bò",
-     "recipe": "Luộc mì, xào bò với rau, cho mì vào đảo đều, nêm nước tương, dầu hào."},
-    {"id": "R57", "if": ["co_mi", "co_tom"], "then": "Mì xào tôm",
-     "recipe": "Xào tôm, rau, cho mì vào đảo nhanh tay, nêm muối, tiêu, nước tương."},
-    {"id": "R58", "if": ["co_mi", "co_trung"], "then": "Mì trứng chiên giòn",
-     "recipe": "Chiên mì chín giòn, rưới sốt trứng và rau củ lên trên."},
-    {"id": "R59", "if": ["co_mi", "co_ga"], "then": "Mì gà nấm",
-     "recipe": "Luộc mì, xào gà và nấm, chan nước dùng nóng, thêm hành ngò."},
-    {"id": "R60", "if": ["co_mi", "co_ca"], "then": "Mì cá chiên",
-     "recipe": "Chiên cá, xào mì với nước tương, bày cá lên trên mì."},
-
-    {"id": "R61", "if": ["co_banh_my", "co_thit"], "then": "Bánh mì thịt",
-     "recipe": "Kẹp thịt, dưa leo, pate, rau thơm, chan nước sốt, ăn kèm tương ớt."},
-    {"id": "R62", "if": ["co_banh_my", "co_trung"], "then": "Bánh mì trứng",
-     "recipe": "Rán trứng, kẹp vào bánh mì, thêm tương ớt, dưa leo, rau mùi."},
-    {"id": "R63", "if": ["co_banh_my", "co_pate"], "then": "Bánh mì pate",
-     "recipe": "Phết pate lên bánh mì nóng, thêm dưa chua, ớt, rau thơm."},
-    {"id": "R64", "if": ["co_banh_my", "co_xiu_mai"], "then": "Bánh mì xíu mại",
-     "recipe": "Làm xíu mại sốt cà chua, chan lên bánh mì, ăn nóng."},
-    {"id": "R65", "if": ["co_banh_my", "co_bo"], "then": "Bánh mì bơ tỏi",
-     "recipe": "Phết bơ tỏi lên bánh mì, nướng vàng giòn, thơm bơ."},
-
-    {"id": "R66", "if": ["co_xoi", "co_ga"], "then": "Xôi gà",
-     "recipe": "Đồ xôi chín, xé thịt gà, phi hành, trộn chung, thêm nước mỡ hành."},
-    {"id": "R67", "if": ["co_xoi", "co_xe"], "then": "Xôi xéo",
-     "recipe": "Đồ xôi nếp vàng với đậu xanh nghiền, chan mỡ hành, hành phi."},
-    {"id": "R68", "if": ["co_xoi", "co_thit_heo"], "then": "Xôi mặn",
-     "recipe": "Xôi trắng ăn kèm chả lụa, lạp xưởng, trứng cút, hành phi."},
-    {"id": "R69", "if": ["co_xoi", "co_dau_phong"], "then": "Xôi đậu phộng",
-     "recipe": "Đồ xôi với đậu phộng chín, ăn kèm muối mè."},
-    {"id": "R70", "if": ["co_xoi", "co_dua"], "then": "Xôi dừa",
-     "recipe": "Trộn dừa nạo với xôi chín, thêm mè, đường, ăn ngọt thơm."},
-
-    {"id": "R71", "if": ["co_banh_cuon", "co_thit_bam"], "then": "Bánh cuốn thịt băm",
-     "recipe": "Tráng bột mỏng, cho thịt băm xào vào giữa, cuộn lại, rắc hành phi."},
-    {"id": "R72", "if": ["co_banh_cuon", "co_trung"], "then": "Bánh cuốn trứng",
-     "recipe": "Tráng bột với trứng, cuộn với nấm, hành, ăn kèm nước mắm chua ngọt."},
-    {"id": "R73", "if": ["co_banh_cuon", "co_tom"], "then": "Bánh cuốn tôm",
-     "recipe": "Tráng bột mỏng, cho tôm xay hấp chín, cuộn, ăn kèm rau thơm."},
-    {"id": "R74", "if": ["co_banh_cuon", "co_moc"], "then": "Bánh cuốn mộc nhĩ",
-     "recipe": "Trộn mộc nhĩ với thịt, hành phi, cuộn trong bánh cuốn, chan nước mắm."},
-    {"id": "R75", "if": ["co_banh_cuon", "co_ca_chua"], "then": "Bánh cuốn cà chua lạ miệng",
-     "recipe": "Thêm nước cà chua vào bột tráng, tạo màu đỏ đẹp, ăn kèm rau sống."},
-
-    {"id": "R76", "if": ["co_chao", "co_thit_ga"], "then": "Cháo gà xé phay",
-     "recipe": "Luộc gà, xé nhỏ, cho vào cháo, thêm hành, tiêu, gừng, ăn nóng."},
-    {"id": "R77", "if": ["co_chao", "co_thit_bo"], "then": "Cháo bò bằm",
-     "recipe": "Nấu cháo loãng, thêm thịt bò bằm, hành, tiêu, nêm mắm vừa ăn."},
-    {"id": "R78", "if": ["co_chao", "co_tom"], "then": "Cháo tôm hành",
-     "recipe": "Nấu cháo gạo, cho tôm vào khuấy đều, thêm hành lá, tiêu khi ăn."},
-    {"id": "R79", "if": ["co_chao", "co_ca"], "then": "Cháo cá hồi",
-     "recipe": "Luộc cá hồi, cho vào cháo, nêm muối, hành, tiêu, gừng."},
-    {"id": "R80", "if": ["co_chao", "co_cua"], "then": "Cháo cua đồng",
-     "recipe": "Lọc thịt cua, cho vào cháo, thêm hành, tiêu, ăn nóng."},
-
-    {"id": "R81", "if": ["co_banh_trang", "co_thit_heo"], "then": "Bánh tráng cuốn thịt heo",
-     "recipe": "Luộc thịt heo, cắt lát, cuốn cùng rau sống, bánh tráng, chấm mắm nêm."},
-    {"id": "R82", "if": ["co_banh_trang", "co_tom"], "then": "Bánh tráng tôm thịt",
-     "recipe": "Cuốn tôm, thịt, rau, bún trong bánh tráng, chấm nước mắm chua ngọt."},
-    {"id": "R83", "if": ["co_banh_trang", "co_trung"], "then": "Bánh tráng nướng trứng",
-     "recipe": "Tráng bánh tráng trên than, đập trứng, thêm hành, xúc xích, nướng giòn."},
-    {"id": "R84", "if": ["co_banh_trang", "co_bo"], "then": "Bánh tráng bơ",
-     "recipe": "Trộn bánh tráng với bơ, muối tôm, hành phi, trứng cút."},
-    {"id": "R85", "if": ["co_banh_trang", "co_xa_te"], "then": "Bánh tráng sa tế",
-     "recipe": "Trộn bánh tráng với sa tế, muối, tôm khô, hành phi, bò khô."},
-
-    {"id": "R86", "if": ["co_banh_xeo", "co_tom"], "then": "Bánh xèo tôm",
-     "recipe": "Pha bột bánh xèo, đổ vào chảo, cho tôm, giá, hành, chiên vàng giòn."},
-    {"id": "R87", "if": ["co_banh_xeo", "co_thit_heo"], "then": "Bánh xèo thịt heo",
-     "recipe": "Đổ bột bánh xèo, cho thịt heo, giá, hành, chiên giòn, ăn kèm rau sống."},
-    {"id": "R88", "if": ["co_banh_xeo", "co_muc"], "then": "Bánh xèo mực",
-     "recipe": "Đổ bột bánh xèo, cho mực, giá, chiên vàng, chấm nước mắm chua ngọt."},
-    {"id": "R89", "if": ["co_banh_xeo", "co_bo"], "then": "Bánh xèo bò",
-     "recipe": "Xào bò, đổ vào bánh xèo, thêm giá, chiên giòn, ăn kèm rau thơm."},
-    {"id": "R90", "if": ["co_banh_xeo", "co_ca"], "then": "Bánh xèo cá",
-     "recipe": "Cho cá cắt nhỏ vào nhân bánh xèo, chiên vàng giòn, chấm nước mắm."},
-
-    {"id": "R91", "if": ["co_banh_bot_loc", "co_tom"], "then": "Bánh bột lọc tôm",
-     "recipe": "Nhào bột lọc, cho tôm rim vào giữa, gói lá chuối, hấp chín."},
-    {"id": "R92", "if": ["co_banh_bot_loc", "co_thit"], "then": "Bánh bột lọc thịt",
-     "recipe": "Nhân thịt băm xào, gói trong bột lọc, hấp 15 phút, ăn chấm mắm."},
-    {"id": "R93", "if": ["co_banh_bot_loc", "co_dua"], "then": "Bánh bột lọc nhân dừa",
-     "recipe": "Trộn dừa nạo với đường, gói trong bột lọc, hấp chín, ăn ngọt."},
-    {"id": "R94", "if": ["co_banh_bot_loc", "co_dau_xanh"], "then": "Bánh bột lọc đậu xanh",
-     "recipe": "Nhân đậu xanh hấp, gói trong bột lọc, hấp chín, ăn kèm nước cốt dừa."},
-    {"id": "R95", "if": ["co_banh_bot_loc", "co_bo"], "then": "Bánh bột lọc bơ tỏi",
-     "recipe": "Sau khi hấp chín, phi bơ tỏi rưới lên bánh lọc, dậy mùi thơm."},
-
-    {"id": "R96", "if": ["co_banh_beo", "co_tom"], "then": "Bánh bèo tôm cháy",
-     "recipe": "Đổ bột bánh bèo vào chén, hấp chín, rắc tôm cháy, hành phi, chan nước mắm."},
-    {"id": "R97", "if": ["co_banh_beo", "co_thit"], "then": "Bánh bèo thịt bằm",
-     "recipe": "Làm bánh bèo hấp, thêm thịt bằm xào, rắc hành phi, chan nước mắm."},
-    {"id": "R98", "if": ["co_banh_beo", "co_bo"], "then": "Bánh bèo bơ hành",
-     "recipe": "Phi hành lá với bơ, rưới lên bánh bèo vừa hấp chín, ăn nóng."},
-    {"id": "R99", "if": ["co_banh_beo", "co_dua"], "then": "Bánh bèo ngọt dừa",
-     "recipe": "Bánh bèo hấp chín, rưới nước cốt dừa, thêm mè rang, đường."},
-    {"id": "R100", "if": ["co_banh_beo", "co_toi"], "then": "Bánh bèo mắm tỏi",
-     "recipe": "Chan nước mắm tỏi ớt pha chua ngọt lên bánh bèo, ăn cùng hành phi."}
-
-  ]
+    "rules": [
+        {
+            "id": "R01",
+            "if": [
+                "co_thit_ga",
+                "co_gung"
+            ],
+            "then": "Gà kho gừng",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "thịt gà",
+                    "unit": "g"
+                },
+                {
+                    "amount": 10,
+                    "name": "gừng",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "tỏi",
+                    "unit": "tép"
+                },
+                {
+                    "amount": 1,
+                    "name": "nước mắm",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "đường",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                },
+                {
+                    "amount": 5,
+                    "name": "hành lá",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "chả mực",
+                    "unit": "cái"
+                }
+            ],
+            "recipe": {
+                "b1": "Rửa sạch thịt gà, cắt miếng vừa ăn.",
+                "b2": "Gừng cạo vỏ, thái sợi; tỏi băm nhỏ.",
+                "b3": "Ướp gà với gừng, tỏi, nước mắm, đường trong 30 phút.",
+                "b4": "Bắc nồi lên bếp, phi tỏi với dầu ăn thơm.",
+                "b5": "Cho gà vào xào săn 5-7 phút.",
+                "b6": "Đổ nước vừa ngập gà, kho nhỏ lửa 20 phút đến khi nước sệt và gà thấm gia vị.",
+                "b7": "Nêm lại nếu cần, rắc hành lá, múc ra đĩa."
+            },
+            "video": "https://www.youtube.com/watch?v=xFzQdCIrgko",
+            "image": "https://img.youtube.com/vi/xFzQdCIrgko/maxresdefault.jpg"
+        },
+        {
+            "id": "R02",
+            "if": [
+                "co_thit_ga",
+                "co_sa"
+            ],
+            "then": "Gà xào sả ớt",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "thịt gà",
+                    "unit": "g"
+                },
+                {
+                    "amount": 10,
+                    "name": "sả",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "ớt",
+                    "unit": "trái"
+                },
+                {
+                    "amount": 1,
+                    "name": "tỏi",
+                    "unit": "tép"
+                },
+                {
+                    "amount": 1,
+                    "name": "nước mắm",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.25,
+                    "name": "tiêu",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                }
+            ],
+            "recipe": {
+                "b1": "Thịt gà rửa sạch, cắt miếng vừa ăn.",
+                "b2": "Sả băm nhỏ, ớt thái lát, tỏi băm.",
+                "b3": "Ướp gà với sả, ớt, tỏi, nước mắm, tiêu, để 20 phút.",
+                "b4": "Bắc chảo, phi tỏi và sả với dầu thơm.",
+                "b5": "Cho gà vào xào 7-10 phút đến khi chín vàng.",
+                "b6": "Nêm lại gia vị, tắt bếp, rắc hành lá nếu thích."
+            },
+            "video": "https://www.youtube.com/watch?v=gUyUHPTDaTA",
+            "image": "https://img.youtube.com/vi/gUyUHPTDaTA/maxresdefault.jpg"
+        },
+        {
+            "id": "R03",
+            "if": [
+                "co_thit_ga",
+                "co_hanh_tay"
+            ],
+            "then": "Gà xào hành tây",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "thịt gà",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "hành tây",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "tỏi",
+                    "unit": "tép"
+                },
+                {
+                    "amount": 1,
+                    "name": "nước mắm",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.25,
+                    "name": "tiêu",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                }
+            ],
+            "recipe": {
+                "b1": "Thịt gà thái mỏng, ướp nước mắm, tiêu, đường 15 phút.",
+                "b2": "Hành tây thái múi cau, tỏi băm.",
+                "b3": "Phi tỏi với dầu ăn cho thơm.",
+                "b4": "Cho gà vào xào săn 5-7 phút.",
+                "b5": "Cho hành tây vào đảo nhanh 2-3 phút, nêm lại gia vị.",
+                "b6": "Tắt bếp, múc ra đĩa."
+            },
+            "video": "https://www.youtube.com/watch?v=ZvhjvDxDvPc",
+            "image": "https://img.youtube.com/vi/ZvhjvDxDvPc/maxresdefault.jpg"
+        },
+        {
+            "id": "R04",
+            "if": [
+                "co_thit_ga",
+                "co_ot",
+                "co_toi"
+            ],
+            "then": "Gà chiên nước mắm",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "thịt gà",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "tỏi",
+                    "unit": "tép"
+                },
+                {
+                    "amount": 1,
+                    "name": "ớt",
+                    "unit": "trái"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "đường",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "nước mắm",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 2,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                }
+            ],
+            "recipe": {
+                "b1": "Gà rửa sạch, cắt miếng vừa ăn, để ráo.",
+                "b2": "Chiên gà vàng giòn trong dầu nóng 5-7 phút, vớt ra để ráo dầu.",
+                "b3": "Phi tỏi và ớt với dầu, cho đường, nước mắm vào nấu sệt thành nước sốt.",
+                "b4": "Cho gà vào đảo đều để thấm sốt, tắt bếp, múc ra đĩa."
+            },
+            "video": "https://www.youtube.com/watch?v=HrC7ZrvrP-s",
+            "image": "https://img.youtube.com/vi/HrC7ZrvrP-s/maxresdefault.jpg"
+        },
+        {
+            "id": "R05",
+            "if": [
+                "co_thit_ga",
+                "co_nghe"
+            ],
+            "then": "Gà rang nghệ",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "thịt gà",
+                    "unit": "g"
+                },
+                {
+                    "amount": 10,
+                    "name": "nghệ tươi",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "tỏi",
+                    "unit": "tép"
+                },
+                {
+                    "amount": 0.25,
+                    "name": "tiêu",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                }
+            ],
+            "recipe": {
+                "b1": "Thịt gà cắt miếng vừa ăn, ướp với nghệ, tỏi, tiêu 20 phút.",
+                "b2": "Bắc chảo, cho dầu, phi tỏi thơm.",
+                "b3": "Cho gà vào rang nhỏ lửa 10-15 phút đến khi chín vàng, thơm.",
+                "b4": "Nêm lại nếu cần, tắt bếp, múc ra đĩa."
+            },
+            "video": "https://www.youtube.com/watch?v=-vqkGWJ7YT8",
+            "image": "https://img.youtube.com/vi/-vqkGWJ7YT8/maxresdefault.jpg"
+        },
+        {
+            "id": "R06",
+            "if": [
+                "co_thit_lon",
+                "co_mam_tom"
+            ],
+            "then": "Thịt lợn rang mắm tôm",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "thịt lợn",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "mắm tôm",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "đường",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "hành tím",
+                    "unit": "củ"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                }
+            ],
+            "recipe": {
+                "b1": "Hành tím băm nhỏ, phi với dầu ăn cho thơm.",
+                "b2": "Cho thịt lợn vào xào trên lửa vừa 5-7 phút đến khi săn lại và vàng nhẹ.",
+                "b3": "Thêm mắm tôm, đường vào đảo đều 3-5 phút cho thịt thấm gia vị.",
+                "b4": "Tắt bếp, múc ra đĩa."
+            },
+            "video": "https://www.youtube.com/watch?v=rZ9toDYYxEU",
+            "image": "https://img.youtube.com/vi/rZ9toDYYxEU/hqdefault.jpg"
+        },
+        {
+            "id": "R07",
+            "if": [
+                "co_thit_lon",
+                "co_hanh_tay"
+            ],
+            "then": "Thịt lợn xào hành tây",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "thịt lợn",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "hành tây",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "tỏi",
+                    "unit": "tép"
+                },
+                {
+                    "amount": 1,
+                    "name": "nước mắm",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.25,
+                    "name": "tiêu",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                }
+            ],
+            "recipe": {
+                "b1": "Thịt lợn thái lát, ướp với nước mắm, tiêu 15 phút.",
+                "b2": "Hành tây thái múi cau, tỏi băm.",
+                "b3": "Phi tỏi với dầu ăn cho thơm, cho thịt lợn vào xào săn 5-7 phút.",
+                "b4": "Cho hành tây vào đảo nhanh 2-3 phút, nêm lại vừa ăn.",
+                "b5": "Tắt bếp, múc ra đĩa."
+            },
+            "video": "https://www.youtube.com/watch?v=1BO8vGeDw0I",
+            "image": "https://img.youtube.com/vi/1BO8vGeDw0I/maxresdefault.jpg"
+        },
+        {
+            "id": "R08",
+            "if": [
+                "co_thit_lon",
+                "co_ot"
+            ],
+            "then": "Thịt lợn xào ớt chuông",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "thịt lợn",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "ớt chuông",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "tỏi",
+                    "unit": "tép"
+                },
+                {
+                    "amount": 0.25,
+                    "name": "tiêu",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                }
+            ],
+            "recipe": {
+                "b1": "Thịt lợn thái miếng vừa ăn, ướp với tiêu, tỏi 15 phút.",
+                "b2": "Phi tỏi với dầu ăn, cho thịt vào xào săn 5-7 phút.",
+                "b3": "Cho ớt chuông vào đảo thêm 2-3 phút, nêm lại gia vị vừa ăn.",
+                "b4": "Tắt bếp, múc ra đĩa."
+            },
+            "video": "https://www.youtube.com/watch?v=n5buemy_3Dc",
+            "image": "https://img.youtube.com/vi/n5buemy_3Dc/hqdefault.jpg"
+        },
+        {
+            "id": "R09",
+            "if": [
+                "co_thit_lon",
+                "co_mam",
+                "co_duong"
+            ],
+            "then": "Thịt kho tàu",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "thịt lợn",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "nước mắm",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "đường",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.25,
+                    "name": "tiêu",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                }
+            ],
+            "recipe": {
+                "b1": "Thịt cắt khối vừa ăn, ướp với nước mắm, đường, tiêu 15 phút.",
+                "b2": "Bắc nồi lên bếp, phi thơm dầu, cho thịt vào xào săn 5-7 phút.",
+                "b3": "Thêm nước vừa ngập thịt, kho nhỏ lửa 20-25 phút đến khi thịt mềm và nước sánh.",
+                "b4": "Nêm lại vừa ăn, tắt bếp, múc ra đĩa."
+            },
+            "video": "https://www.youtube.com/watch?v=Q5V0uEkdTPg",
+            "image": "https://img.youtube.com/vi/Q5V0uEkdTPg/maxresdefault.jpg"
+        },
+        {
+            "id": "R10",
+            "if": [
+                "co_thit_lon",
+                "co_ca_ri"
+            ],
+            "then": "Cà ri heo",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "thịt lợn",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "bột cà ri",
+                    "unit": "muỗng canh"
+                },
+                {
+                    "amount": 50,
+                    "name": "khoai tây",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "nước cốt dừa",
+                    "unit": "ml"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                }
+            ],
+            "recipe": {
+                "b1": "Thịt lợn cắt miếng vừa ăn, ướp với bột cà ri 15 phút.",
+                "b2": "Bắc nồi, phi bột cà ri với dầu ăn 1-2 phút cho thơm.",
+                "b3": "Cho thịt vào xào săn, thêm khoai tây cắt miếng, nấu 5 phút.",
+                "b4": "Đổ nước cốt dừa, nấu nhỏ lửa 20 phút đến khi thịt mềm và nước sệt lại.",
+                "b5": "Nêm lại vừa ăn, tắt bếp, múc ra đĩa."
+            },
+            "video": "https://www.youtube.com/watch?v=LqK10BtdlcY",
+            "image": "https://img.youtube.com/vi/LqK10BtdlcY/hqdefault.jpg"
+        },
+        {
+            "id": "R11",
+            "if": [
+                "co_thit_bo",
+                "co_hanh_tay"
+            ],
+            "then": "Bò xào hành tây",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "thịt bò",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "hành tây",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu hào",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.25,
+                    "name": "tiêu",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                },
+                {
+                    "amount": 1,
+                    "name": "tỏi",
+                    "unit": "tép"
+                }
+            ],
+            "recipe": {
+                "b1": "Thịt bò thái mỏng, ướp với dầu hào và tiêu 15 phút.",
+                "b2": "Hành tây thái múi cau, tỏi băm nhỏ.",
+                "b3": "Bắc chảo lửa lớn, phi tỏi với dầu ăn cho thơm.",
+                "b4": "Cho bò vào xào nhanh tay 3-5 phút đến khi săn nhưng vẫn mềm.",
+                "b5": "Thêm hành tây, đảo nhanh 1-2 phút, nêm lại vừa ăn, tắt bếp, múc ra đĩa."
+            },
+            "video": "http://youtube.com/watch?v=KpNanLvoa8g",
+            "image": "https://img.youtube.com/vi/KpNanLvoa8g/maxresdefault.jpg"
+        },
+        {
+            "id": "R12",
+            "if": [
+                "co_thit_bo",
+                "co_tieu_den"
+            ],
+            "then": "Bò lúc lắc",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "thịt bò",
+                    "unit": "g"
+                },
+                {
+                    "amount": 0.25,
+                    "name": "tiêu đen",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "nước tương",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                },
+                {
+                    "amount": 1,
+                    "name": "tỏi",
+                    "unit": "tép"
+                }
+            ],
+            "recipe": {
+                "b1": "Thịt bò cắt khối vuông, ướp với tiêu đen, nước tương 15 phút.",
+                "b2": "Bắc chảo lửa lớn, phi tỏi với dầu ăn cho thơm.",
+                "b3": "Cho bò vào xào nhanh tay 5-7 phút đến khi săn, chín vừa.",
+                "b4": "Ăn kèm khoai tây chiên, múc ra đĩa."
+            },
+            "video": "https://www.youtube.com/watch?v=MRq6KIG-XQM",
+            "image": "https://img.youtube.com/vi/MRq6KIG-XQM/maxresdefault.jpg"
+        },
+        {
+            "id": "R13",
+            "if": [
+                "co_thit_bo",
+                "co_ot",
+                "co_toi"
+            ],
+            "then": "Bò xào ớt tỏi",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "thịt bò",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "tỏi",
+                    "unit": "tép"
+                },
+                {
+                    "amount": 1,
+                    "name": "ớt",
+                    "unit": "trái"
+                },
+                {
+                    "amount": 1,
+                    "name": "nước tương",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.25,
+                    "name": "tiêu",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                }
+            ],
+            "recipe": {
+                "b1": "Tỏi băm, ớt thái lát.",
+                "b2": "Phi tỏi với dầu ăn cho thơm, cho bò vào xào nhanh 3-5 phút.",
+                "b3": "Thêm ớt, nêm nước tương, tiêu, đảo nhanh 1-2 phút, tắt bếp, múc ra đĩa."
+            },
+            "video": "https://www.youtube.com/watch?v=-Dq_ho-R22s",
+            "image": "https://img.youtube.com/vi/-Dq_ho-R22s/maxresdefault.jpg"
+        },
+        {
+            "id": "R14",
+            "if": [
+                "co_thit_bo",
+                "co_ca_ri"
+            ],
+            "then": "Bò nấu cà ri",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "thịt bò",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "bột cà ri",
+                    "unit": "muỗng canh"
+                },
+                {
+                    "amount": 50,
+                    "name": "khoai tây",
+                    "unit": "g"
+                },
+                {
+                    "amount": 30,
+                    "name": "cà rốt",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "nước cốt dừa",
+                    "unit": "ml"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                }
+            ],
+            "recipe": {
+                "b1": "Thịt bò cắt miếng vừa ăn, ướp với bột cà ri 15 phút.",
+                "b2": "Phi bột cà ri với dầu ăn 1-2 phút cho thơm.",
+                "b3": "Cho thịt bò vào xào săn, thêm khoai tây, cà rốt, đảo đều 2-3 phút.",
+                "b4": "Đổ nước cốt dừa, ninh nhỏ lửa 20 phút đến khi thịt mềm và nước sệt.",
+                "b5": "Nêm lại vừa ăn, tắt bếp, múc ra đĩa."
+            },
+            "video": "https://www.youtube.com/watch?v=2y50_C4XB_w",
+            "image": "https://img.youtube.com/vi/2y50_C4XB_w/maxresdefault.jpg"
+        },
+        {
+            "id": "R15",
+            "if": [
+                "co_thit_bo",
+                "co_rau_que"
+            ],
+            "then": "Bò xào rau quế",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "thịt bò",
+                    "unit": "g"
+                },
+                {
+                    "amount": 15,
+                    "name": "rau quế",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "tỏi",
+                    "unit": "tép"
+                },
+                {
+                    "amount": 1,
+                    "name": "nước tương",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                }
+            ],
+            "recipe": {
+                "b1": "Bò thái mỏng, ướp nước tương 10 phút.",
+                "b2": "Tỏi băm, rau quế rửa sạch để ráo.",
+                "b3": "Phi tỏi với dầu ăn thơm, cho bò vào xào nhanh 3-5 phút.",
+                "b4": "Thêm rau quế, đảo 1 phút, tắt bếp, múc ra đĩa."
+            },
+            "video": "https://www.youtube.com/watch?v=FWdikvrGuJk",
+            "image": "https://img.youtube.com/vi/FWdikvrGuJk/maxresdefault.jpg"
+        },
+        {
+            "id": "R16",
+            "if": [
+                "co_tom",
+                "co_toi",
+                "co_bo"
+            ],
+            "then": "Tôm nướng bơ tỏi",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "tôm",
+                    "unit": "g"
+                },
+                {
+                    "amount": 10,
+                    "name": "bơ",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "tỏi",
+                    "unit": "tép"
+                },
+                {
+                    "amount": 0.25,
+                    "name": "muối",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.1,
+                    "name": "tiêu",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Tỏi băm nhuyễn, trộn với bơ, muối và tiêu.",
+                "b2": "Phết hỗn hợp bơ tỏi lên tôm đã rửa sạch.",
+                "b3": "Nướng tôm ở 180°C trong 10 phút đến khi tôm chín vàng và thơm.",
+                "b4": "Múc ra đĩa, thưởng thức nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=Oq3JVh-TiqI",
+            "image": "https://img.youtube.com/vi/Oq3JVh-TiqI/maxresdefault.jpg"
+        },
+        {
+            "id": "R17",
+            "if": [
+                "co_tom",
+                "co_ot",
+                "co_toi"
+            ],
+            "then": "Tôm rang me",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "tôm",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "tỏi",
+                    "unit": "tép"
+                },
+                {
+                    "amount": 1,
+                    "name": "ớt",
+                    "unit": "trái"
+                },
+                {
+                    "amount": 1,
+                    "name": "sốt me",
+                    "unit": "muỗng canh"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "đường",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                }
+            ],
+            "recipe": {
+                "b1": "Tỏi băm, ớt thái lát.",
+                "b2": "Chiên tôm với dầu ăn trên lửa vừa 3-5 phút đến khi vàng.",
+                "b3": "Thêm sốt me, đường, ớt vào đảo đều 2-3 phút đến khi sánh.",
+                "b4": "Tắt bếp, múc ra đĩa, ăn nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=01ROwIlDq0k",
+            "image": "https://img.youtube.com/vi/01ROwIlDq0k/maxresdefault.jpg"
+        },
+        {
+            "id": "R18",
+            "if": [
+                "co_tom",
+                "co_thit_lon",
+                "co_trung"
+            ],
+            "then": "Nem rán",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 50,
+                    "name": "tôm",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "thịt lợn",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "trứng",
+                    "unit": "quả"
+                },
+                {
+                    "amount": 10,
+                    "name": "miến",
+                    "unit": "g"
+                },
+                {
+                    "amount": 10,
+                    "name": "nấm",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "bánh đa nem",
+                    "unit": "cái"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                }
+            ],
+            "recipe": {
+                "b1": "Tôm, thịt lợn, trứng đánh đều, trộn với miến, nấm băm nhỏ.",
+                "b2": "Cuốn hỗn hợp vào bánh đa nem.",
+                "b3": "Chiên ngập dầu 3-5 phút đến khi vàng giòn.",
+                "b4": "Vớt ra giấy thấm dầu, thưởng thức."
+            },
+            "video": "https://www.youtube.com/watch?v=VN7GnUm5rfo",
+            "image": "https://img.youtube.com/vi/VN7GnUm5rfo/maxresdefault.jpg"
+        },
+        {
+            "id": "R19",
+            "if": [
+                "co_tom",
+                "co_gao",
+                "co_trung"
+            ],
+            "then": "Cơm chiên tôm",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 100,
+                    "name": "tôm",
+                    "unit": "g"
+                },
+                {
+                    "amount": 150,
+                    "name": "cơm nguội",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "trứng",
+                    "unit": "quả"
+                },
+                {
+                    "amount": 10,
+                    "name": "hành lá",
+                    "unit": "g"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "nước mắm",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.1,
+                    "name": "tiêu",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                }
+            ],
+            "recipe": {
+                "b1": "Đánh trứng, phi trứng với dầu ăn trên chảo đến khi chín vừa.",
+                "b2": "Cho cơm nguội vào đảo đều với trứng.",
+                "b3": "Thêm tôm, hành lá, nêm nước mắm, tiêu, đảo đều 3-5 phút.",
+                "b4": "Tắt bếp, múc ra đĩa, thưởng thức."
+            },
+            "video": "https://www.youtube.com/watch?v=31QjyIE4Kig",
+            "image": "https://img.youtube.com/vi/31QjyIE4Kig/maxresdefault.jpg"
+        },
+        {
+            "id": "R20",
+            "if": [
+                "co_tom",
+                "co_dua"
+            ],
+            "then": "Tôm kho nước dừa",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "tôm",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "nước dừa",
+                    "unit": "ml"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "đường",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "nước mắm",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                }
+            ],
+            "recipe": {
+                "b1": "Phi dầu ăn, cho tôm vào xào săn 3-5 phút.",
+                "b2": "Thêm nước dừa, đường, nước mắm, kho nhỏ lửa 10-12 phút đến khi tôm chín và nước sánh.",
+                "b3": "Nêm lại vừa ăn, tắt bếp, múc ra đĩa."
+            },
+            "video": "https://www.youtube.com/watch?v=b1opzAodc8Q",
+            "image": "https://img.youtube.com/vi/b1opzAodc8Q/maxresdefault.jpg"
+        },
+        {
+            "id": "R21",
+            "if": [
+                "co_muc",
+                "co_toi",
+                "co_ot"
+            ],
+            "then": "Mực xào tỏi ớt",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "mực",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "tỏi",
+                    "unit": "tép"
+                },
+                {
+                    "amount": 1,
+                    "name": "ớt",
+                    "unit": "trái"
+                },
+                {
+                    "amount": 50,
+                    "name": "hành tây",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "nước mắm",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Rửa sạch mực trong nước lạnh, loại bỏ màng mỏng và đầu, cắt khoanh vừa ăn, để ráo. Hành tây bóc vỏ, thái múi cau. Tỏi băm nhuyễn, ớt thái lát chéo.",
+                "b2": "Bắc chảo chống dính, cho 1 muỗng canh dầu ăn, phi tỏi trên lửa vừa 30 giây đến khi vàng nhạt, thơm nức.",
+                "b3": "Cho mực vào chảo, đảo đều 3-5 phút đến khi mực săn, màu trắng đục, hơi cong lại, tránh xào quá lâu.",
+                "b4": "Thêm hành tây và ớt, rưới 0.5 muỗng cà phê nước mắm, đảo nhanh 1-2 phút, giữ hành giòn, mực mềm.",
+                "b5": "Tắt bếp, múc ra đĩa, trang trí thêm lát ớt, thưởng thức nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=7NHwCHqKHnk",
+            "image": "https://img.youtube.com/vi/7NHwCHqKHnk/maxresdefault.jpg"
+        },
+        {
+            "id": "R22",
+            "if": [
+                "co_muc",
+                "co_ca_chua",
+                "co_hanh_tay"
+            ],
+            "then": "Mực xào chua ngọt",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "mực",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "cà chua",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "hành tây",
+                    "unit": "g"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "đường",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "giấm",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                }
+            ],
+            "recipe": {
+                "b1": "Rửa mực sạch, cắt khoanh vừa ăn. Cà chua thái múi cau, hành tây thái múi. Chuẩn bị gia vị chua ngọt: đường, giấm.",
+                "b2": "Phi hành với 1 muỗng canh dầu 20 giây trên lửa vừa đến thơm.",
+                "b3": "Cho mực vào xào 3-5 phút, đảo đều đến khi săn, màu trắng đục, tránh dai.",
+                "b4": "Thêm cà chua, hành tây, 0.5 muỗng cà phê đường và giấm, xào 2-3 phút, đảo nhanh tay để giữ màu đỏ của cà chua tươi.",
+                "b5": "Nêm vừa ăn, tắt bếp, múc ra đĩa, thưởng thức ngay khi nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=yNQYy0Q6-dg",
+            "image": "https://img.youtube.com/vi/yNQYy0Q6-dg/maxresdefault.jpg"
+        },
+        {
+            "id": "R23",
+            "if": [
+                "co_muc",
+                "co_rau_thom"
+            ],
+            "then": "Gỏi mực",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "mực",
+                    "unit": "g"
+                },
+                {
+                    "amount": 20,
+                    "name": "rau thơm",
+                    "unit": "g"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "chanh",
+                    "unit": "quả"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "đường",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "nước mắm",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Luộc mực 3-5 phút đến chín, để ráo, cắt lát vừa ăn. Rau thơm rửa sạch, thái nhỏ.",
+                "b2": "Pha nước trộn: đường, nước mắm, nước cốt chanh, khuấy tan.",
+                "b3": "Trộn mực với rau thơm và nước trộn, đảo nhẹ tay để không làm mực nát.",
+                "b4": "Bày ra đĩa, trang trí thêm vài lá rau thơm, thưởng thức ngay để cảm nhận độ tươi ngon."
+            },
+            "video": "https://www.youtube.com/watch?v/LKyVV3Q-Iog",
+            "image": "https://img.youtube.com/vi/LKyVV3Q-Iog/maxresdefault.jpg"
+        },
+        {
+            "id": "R24",
+            "if": [
+                "co_muc",
+                "co_gao"
+            ],
+            "then": "Cơm chiên mực",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 100,
+                    "name": "mực",
+                    "unit": "g"
+                },
+                {
+                    "amount": 150,
+                    "name": "cơm nguội",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "trứng",
+                    "unit": "quả"
+                },
+                {
+                    "amount": 10,
+                    "name": "hành",
+                    "unit": "g"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "nước mắm",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.1,
+                    "name": "tiêu",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                }
+            ],
+            "recipe": {
+                "b1": "Đánh trứng, phi trứng với dầu 2-3 phút đến khi chín vàng nhạt.",
+                "b2": "Cho cơm nguội vào đảo đều với trứng trên lửa vừa 2 phút.",
+                "b3": "Thêm mực, hành, nước mắm, tiêu, xào 3-5 phút, đảo liên tục để cơm tơi và mực chín vừa.",
+                "b4": "Nêm nếm vừa ăn, tắt bếp, múc ra đĩa, trang trí hành lá nếu thích."
+            },
+            "video": "https://www.youtube.com/watch?v=usTj_4CfGrA",
+            "image": "https://img.youtube.com/vi/usTj_4CfGrA/maxresdefault.jpg"
+        },
+        {
+            "id": "R25",
+            "if": [
+                "co_muc",
+                "co_me"
+            ],
+            "then": "Mực nướng sa tế",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "mực",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "sa tế",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Ướp mực với sa tế và dầu, để 10 phút cho thấm gia vị.",
+                "b2": "Nướng mực trên than hoặc áp chảo 5-7 phút, lật đều đến khi vàng thơm, giữ độ ẩm bên trong.",
+                "b3": "Bày ra đĩa, ăn ngay khi nóng để thưởng thức vị cay nồng, thơm của sa tế và mực mềm ngọt."
+            },
+            "video": "https://www.youtube.com/watch?v=OMpQuilr-lg",
+            "image": "https://img.youtube.com/vi/OMpQuilr-lg/maxresdefault.jpg"
+        },
+        {
+            "id": "R26",
+            "if": [
+                "co_ca",
+                "co_ca_chua"
+            ],
+            "then": "Canh chua cá",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "cá",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "cà chua",
+                    "unit": "g"
+                },
+                {
+                    "amount": 30,
+                    "name": "thơm/pineapple",
+                    "unit": "g"
+                },
+                {
+                    "amount": 10,
+                    "name": "me",
+                    "unit": "g"
+                },
+                {
+                    "amount": 10,
+                    "name": "rau thơm",
+                    "unit": "g"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "nước mắm",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.25,
+                    "name": "muối",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Rửa sạch cá, cắt khúc vừa ăn. Cà chua thái múi cau, thơm gọt vỏ thái lát mỏng. Me ngâm nước ấm, lọc lấy nước cốt.",
+                "b2": "Đun nước sôi, cho cà chua và thơm vào, đun 3-5 phút đến khi mềm, tạo màu đỏ vàng đẹp mắt và vị chua dịu.",
+                "b3": "Cho cá vào nước sôi, hạ lửa vừa, nấu 5-7 phút đến khi cá chín, thịt mềm nhưng không nát.",
+                "b4": "Thêm nước me, nêm nước mắm, muối, nếm thử vừa ăn. Khi vừa đủ chua ngọt, tắt bếp, rắc rau thơm lên trên trước khi múc ra bát."
+            },
+            "video": "https://www.youtube.com/watch?v=OrrpAfkC2bo",
+            "image": "https://img.youtube.com/vi/OrrpAfkC2bo/maxresdefault.jpg"
+        },
+        {
+            "id": "R27",
+            "if": [
+                "co_ca",
+                "co_dua"
+            ],
+            "then": "Cá kho tộ",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 200,
+                    "name": "cá",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "nước dừa",
+                    "unit": "ml"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "đường",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "nước mắm",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.1,
+                    "name": "tiêu",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Rửa sạch cá, để ráo, chuẩn bị nồi đất hoặc nồi dày để kho.",
+                "b2": "Cho cá vào nồi, thêm nước dừa, đường, nước mắm, hạt tiêu. Đun nhỏ lửa, thỉnh thoảng rưới nước kho lên cá để cá thấm đều gia vị.",
+                "b3": "Kho 15-20 phút đến khi nước sệt, cá bóng bẩy, mùi thơm của nước dừa và gia vị quyện vào cá.",
+                "b4": "Tắt bếp, múc cá ra đĩa, thưởng thức với cơm nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=zvlct2ZXhj8",
+            "image": "https://img.youtube.com/vi/zvlct2ZXhj8/maxresdefault.jpg"
+        },
+        {
+            "id": "R28",
+            "if": [
+                "co_ca",
+                "co_muoi"
+            ],
+            "then": "Cá nướng muối ớt",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 200,
+                    "name": "cá",
+                    "unit": "g"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "muối",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "ớt băm",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Rửa sạch cá, khía vài đường trên thân để gia vị thấm đều.",
+                "b2": "Ướp cá với muối, ớt băm và 1 muỗng cà phê dầu ăn, để 10 phút cho thấm.",
+                "b3": "Nướng cá trên than hoa hoặc lò nướng 10-12 phút, lật đều đến khi da cá giòn, thịt chín mềm, mùi thơm lan tỏa.",
+                "b4": "Trình bày ra đĩa, ăn nóng với cơm trắng."
+            },
+            "video": "https://www.youtube.com/watch?v=Gqx5F-qr92w",
+            "image": "https://img.youtube.com/vi/Gqx5F‑qr92w/hqdefault.jpg"
+        },
+        {
+            "id": "R29",
+            "if": [
+                "co_ca",
+                "co_mam"
+            ],
+            "then": "Cá chiên mắm",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 200,
+                    "name": "cá",
+                    "unit": "g"
+                },
+                {
+                    "amount": 2,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                },
+                {
+                    "amount": 1,
+                    "name": "tỏi băm",
+                    "unit": "tép"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "ớt băm",
+                    "unit": "trái"
+                },
+                {
+                    "amount": 1,
+                    "name": "nước mắm",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Rửa cá, để ráo, chiên vàng giòn trên lửa vừa, tránh cháy.",
+                "b2": "Phi tỏi và ớt với 1 muỗng canh dầu thơm, thêm nước mắm, đun nhỏ lửa thành nước sốt.",
+                "b3": "Rưới nước mắm tỏi ớt lên cá, đun thêm 1-2 phút để thấm đều.",
+                "b4": "Múc ra đĩa, trang trí thêm ớt tươi nếu muốn, ăn ngay khi nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=5WGhV8PwsWQ",
+            "image": "https://img.youtube.com/vi/5WGhV8PwsWQ/maxresdefault.jpg"
+        },
+        {
+            "id": "R30",
+            "if": [
+                "co_ca",
+                "co_ot",
+                "co_toi"
+            ],
+            "then": "Cá xào ớt tỏi",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 200,
+                    "name": "cá",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "tỏi băm",
+                    "unit": "tép"
+                },
+                {
+                    "amount": 1,
+                    "name": "ớt",
+                    "unit": "trái"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "nước mắm",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Rửa cá, cắt khúc vừa ăn, để ráo. Tỏi băm nhuyễn, ớt thái lát chéo.",
+                "b2": "Phi tỏi với dầu trên lửa vừa 30 giây đến thơm.",
+                "b3": "Cho cá vào xào 5 phút đến khi săn, thêm ớt và nước mắm, đảo nhanh tay để cá thấm gia vị nhưng không nát.",
+                "b4": "Tắt bếp, múc ra đĩa, thưởng thức nóng với cơm trắng."
+            },
+            "video": "https://www.youtube.com/shorts/l-gr2PqZRlE",
+            "image": "https://img.youtube.com/vi/l-gr2PqZRlE/maxresdefault.jpg"
+        },
+        {
+            "id": "R31",
+            "if": [
+                "co_cua",
+                "co_gach_cua",
+                "co_gao"
+            ],
+            "then": "Bún riêu cua",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 200,
+                    "name": "cua",
+                    "unit": "g"
+                },
+                {
+                    "amount": 30,
+                    "name": "gạch cua",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "cà chua",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "đậu phụ",
+                    "unit": "g"
+                },
+                {
+                    "amount": 10,
+                    "name": "hành phi",
+                    "unit": "g"
+                },
+                {
+                    "amount": 100,
+                    "name": "bún tươi",
+                    "unit": "g"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "nước mắm",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Rửa sạch cua, giã nhuyễn hoặc xay nhẹ, lọc qua rây để lấy nước cốt. Giữ lại gạch cua riêng, không để lẫn vỏ.",
+                "b2": "Cà chua rửa sạch, thái múi cau, đun nóng 1 muỗng canh dầu ăn trong nồi, phi nhẹ cà chua 1-2 phút đến khi mềm, dậy mùi thơm và nước cà chua hơi sánh.",
+                "b3": "Đổ nước cua vào nồi cà chua, đun lửa vừa 5-7 phút để nước sôi liu riu, màu đỏ tươi đẹp mắt, tạo vị ngọt tự nhiên.",
+                "b4": "Cho đậu phụ cắt miếng vừa ăn vào nồi, thêm gạch cua, hạ lửa nhỏ, nêm nước mắm, muối, nếm vừa ăn. Đun thêm 2-3 phút để gạch cua tan nhẹ, hòa quyện nước dùng.",
+                "b5": "Luộc bún tươi chín, xếp ra bát. Chan nước riêu nóng vừa nấu, rắc hành phi vàng giòn lên trên, trang trí rau sống.",
+                "b6": "Thưởng thức ngay khi còn nóng để cảm nhận vị ngọt đậm đà của cua, vị chua dịu của cà chua, và mùi thơm đặc trưng của hành phi."
+            },
+            "video": "https://www.youtube.com/watch?v=u5AeEvs1tyc",
+            "image": "https://img.youtube.com/vi/u5AeEvs1tyc/maxresdefault.jpg"
+        },
+        {
+            "id": "R32",
+            "if": [
+                "co_cua",
+                "co_tom"
+            ],
+            "then": "Lẩu hải sản",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 100,
+                    "name": "xương heo hoặc gà",
+                    "unit": "g"
+                },
+                {
+                    "amount": 100,
+                    "name": "tôm",
+                    "unit": "g"
+                },
+                {
+                    "amount": 150,
+                    "name": "cua",
+                    "unit": "g"
+                },
+                {
+                    "amount": 100,
+                    "name": "mực",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "rau các loại",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "nấm",
+                    "unit": "g"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "nước mắm",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Đun nước xương để lấy nước dùng trong 15 phút.",
+                "b2": "Thêm tôm, cua, mực vào nấu vừa lửa đến khi chín, giữ độ ngọt tự nhiên của hải sản.",
+                "b3": "Thêm rau và nấm, nêm nước mắm vừa ăn, đun sôi nhẹ 2-3 phút, tránh rau nát.",
+                "b4": "Dọn ra nồi lẩu, thưởng thức nóng hổi, kèm bún hoặc mì."
+            },
+            "video": "https://www.youtube.com/watch?v=p0-xwSLdtPQ",
+            "image": "https://img.youtube.com/vi/p0-xwSLdtPQ/hqdefault.jpg"
+        },
+        {
+            "id": "R33",
+            "if": [
+                "co_cua",
+                "co_dua"
+            ],
+            "then": "Cua rang me",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 200,
+                    "name": "cua",
+                    "unit": "g"
+                },
+                {
+                    "amount": 10,
+                    "name": "nước me",
+                    "unit": "g"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "đường",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                }
+            ],
+            "recipe": {
+                "b1": "Chiên sơ cua đến khi lớp vỏ vàng, thịt vẫn ngọt.",
+                "b2": "Phi dầu với nước me và đường tạo sốt chua ngọt sánh mịn.",
+                "b3": "Cho cua vào đảo đều 3-5 phút, nước sốt bám đều vỏ cua, tắt bếp, thưởng thức nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=CW2vam-YL8Y",
+            "image": "https://img.youtube.com/vi/CW2vam-YL8Y/hqdefault.jpg"
+        },
+        {
+            "id": "R34",
+            "if": [
+                "co_cua",
+                "co_ot"
+            ],
+            "then": "Cua rang muối",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 200,
+                    "name": "cua",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "muối ớt",
+                    "unit": "muỗng canh"
+                },
+                {
+                    "amount": 0.1,
+                    "name": "tiêu",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.1,
+                    "name": "bột ngọt",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Rửa cua, để ráo, cắt miếng vừa ăn.",
+                "b2": "Rang cua với muối ớt, bột ngọt, tiêu trên lửa vừa, đảo đều đến khi lớp muối khô và thấm vào cua.",
+                "b3": "Tắt bếp, bày ra đĩa, thưởng thức nóng với cơm."
+            },
+            "video": "https://www.youtube.com/watch?v=mwrHbfvVe2g",
+            "image": "https://img.youtube.com/vi/mwrHbfvVe2g/maxresdefault.jpg"
+        },
+        {
+            "id": "R35",
+            "if": [
+                "co_cua",
+                "co_trung"
+            ],
+            "then": "Cua hấp trứng",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 200,
+                    "name": "cua",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "trứng",
+                    "unit": "quả"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "muối tiêu chanh",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Đặt trứng đánh nhẹ lên thịt cua, chuẩn bị nồi hấp có nước sôi.",
+                "b2": "Hấp 7-10 phút vừa tới, cua chín mềm, trứng hơi đông nhưng giữ độ ngọt và béo.",
+                "b3": "Tắt bếp, chấm muối tiêu chanh, thưởng thức ngay khi nóng."
+            },
+            "video": "https://www.youtube.com/shorts/aLSb5cXRR20",
+            "image": "https://img.youtube.com/vi/aLSb5cXRR20/maxresdefault.jpg"
+        },
+        {
+            "id": "R36",
+            "if": [
+                "co_trung",
+                "co_ca_chua"
+            ],
+            "then": "Trứng sốt cà chua",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 2,
+                    "name": "trứng gà",
+                    "unit": "quả"
+                },
+                {
+                    "amount": 100,
+                    "name": "cà chua",
+                    "unit": "g"
+                },
+                {
+                    "amount": 5,
+                    "name": "hành tím băm",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                },
+                {
+                    "amount": 0.25,
+                    "name": "muối",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.25,
+                    "name": "đường",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Rửa sạch cà chua, thái múi cau, băm hành tím.",
+                "b2": "Đun nóng dầu ăn trong chảo, phi hành tím đến khi dậy mùi thơm.",
+                "b3": "Thêm cà chua vào xào lửa vừa 3-4 phút cho mềm, hơi sệt, nêm muối và đường.",
+                "b4": "Đánh trứng đều, đổ từ từ vào chảo cà chua, khuấy nhẹ tay để trứng tan đều và chín vừa tới.",
+                "b5": "Khi trứng vàng mềm, tắt bếp, múc ra đĩa, thưởng thức nóng với cơm."
+            },
+            "video": "https://www.youtube.com/watch?v=nhfLpncV9L4",
+            "image": "https://img.youtube.com/vi/nhfLpncV9L4/hqdefault.jpg"
+        },
+        {
+            "id": "R37",
+            "if": [
+                "co_trung",
+                "co_ot"
+            ],
+            "then": "Trứng chiên ớt chuông",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 2,
+                    "name": "trứng gà",
+                    "unit": "quả"
+                },
+                {
+                    "amount": 50,
+                    "name": "ớt chuông",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                },
+                {
+                    "amount": 0.25,
+                    "name": "muối",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Rửa sạch ớt chuông, bỏ hạt, thái nhỏ.",
+                "b2": "Đánh trứng với muối, thêm ớt chuông vào trộn đều.",
+                "b3": "Đun chảo với dầu, đổ trứng vào, rán lửa nhỏ 2-3 phút một mặt đến khi vàng đều.",
+                "b4": "Lật mặt còn lại, rán thêm 1-2 phút, múc ra đĩa, ăn nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=gG7RQJzx7ns",
+            "image": "https://img.youtube.com/vi/gG7RQJzx7ns/maxresdefault.jpg"
+        },
+        {
+            "id": "R38",
+            "if": [
+                "co_trung",
+                "co_hanh"
+            ],
+            "then": "Trứng chiên hành",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 2,
+                    "name": "trứng gà",
+                    "unit": "quả"
+                },
+                {
+                    "amount": 10,
+                    "name": "hành lá",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                },
+                {
+                    "amount": 0.25,
+                    "name": "muối",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.1,
+                    "name": "tiêu",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Rửa sạch hành lá, thái nhỏ.",
+                "b2": "Đánh trứng với muối, tiêu, trộn hành lá vào.",
+                "b3": "Đun chảo với dầu, đổ trứng vào, chiên lửa vừa đến khi trứng vàng thơm đều.",
+                "b4": "Múc ra đĩa, thưởng thức nóng với cơm."
+            },
+            "video": "https://www.youtube.com/watch?v=ePs4_yOZgwk",
+            "image": "https://img.youtube.com/vi/ePs4_yOZgwk/maxresdefault.jpg"
+        },
+        {
+            "id": "R39",
+            "if": [
+                "co_trung",
+                "co_toi",
+                "co_com"
+            ],
+            "then": "Cơm chiên trứng",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "cơm nguội",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "trứng gà",
+                    "unit": "quả"
+                },
+                {
+                    "amount": 5,
+                    "name": "tỏi băm",
+                    "unit": "g"
+                },
+                {
+                    "amount": 5,
+                    "name": "hành lá",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "nước mắm",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.1,
+                    "name": "tiêu",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Phi tỏi trong chảo với dầu nóng đến thơm.",
+                "b2": "Thêm cơm nguội vào đảo đều, tách nhỏ các hạt cơm.",
+                "b3": "Đánh trứng, đổ vào chảo, đảo nhanh tay để trứng chín đều bám vào cơm.",
+                "b4": "Nêm nước mắm, tiêu, rắc hành lá, đảo đều, tắt bếp, dọn ra đĩa."
+            },
+            "video": "https://www.youtube.com/watch?v=jwNjWv68BfI",
+            "image": "https://img.youtube.com/vi/jwNjWv68BfI/maxresdefault.jpg"
+        },
+        {
+            "id": "R40",
+            "if": [
+                "co_trung",
+                "co_banh_my"
+            ],
+            "then": "Bánh mì trứng ốp la",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 1,
+                    "name": "trứng gà",
+                    "unit": "quả"
+                },
+                {
+                    "amount": 1,
+                    "name": "bánh mì",
+                    "unit": "ổ"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 20,
+                    "name": "dưa leo",
+                    "unit": "g"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "tương ớt",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Đun chảo với dầu, ốp trứng lửa nhỏ đến khi lòng trắng chín, lòng đỏ vẫn còn mềm.",
+                "b2": "Nướng hoặc chiên sơ bánh mì nếu muốn giòn.",
+                "b3": "Xếp trứng lên bánh mì, thêm lát dưa leo, chấm tương ớt theo khẩu vị.",
+                "b4": "Thưởng thức ngay khi nóng để cảm nhận trứng mềm mịn."
+            },
+            "video": "https://www.youtube.com/watch?v=OuT6UoQVXzk",
+            "image": "https://img.youtube.com/vi/OuT6UoQVXzk/maxresdefault.jpg"
+        },
+        {
+            "id": "R41",
+            "if": [
+                "co_rau_muong",
+                "co_toi"
+            ],
+            "then": "Rau muống xào tỏi",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 100,
+                    "name": "rau muống",
+                    "unit": "g"
+                },
+                {
+                    "amount": 5,
+                    "name": "tỏi băm",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "nước mắm",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Rửa rau muống sạch, chẻ nhỏ nếu cần.",
+                "b2": "Luộc sơ 1-2 phút nước sôi, vớt ra để ráo.",
+                "b3": "Phi tỏi trong dầu nóng, cho rau muống vào xào nhanh 1-2 phút.",
+                "b4": "Nêm nước mắm vừa ăn, đảo đều, giữ rau xanh giòn, tắt bếp và thưởng thức ngay."
+            },
+            "video": "https://www.youtube.com/watch?v=Fvzz4bZTjRc",
+            "image": "https://img.youtube.com/vi/Fvzz4bZTjRc/maxresdefault.jpg"
+        },
+        {
+            "id": "R42",
+            "if": [
+                "co_rau_denh",
+                "co_toi"
+            ],
+            "then": "Rau dền luộc",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 100,
+                    "name": "rau dền",
+                    "unit": "g"
+                },
+                {
+                    "amount": 5,
+                    "name": "tỏi băm",
+                    "unit": "g"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "nước mắm",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Rửa rau dền sạch, để ráo.",
+                "b2": "Đun nước sôi, cho rau dền vào luộc 2-3 phút cho chín tới xanh tươi.",
+                "b3": "Vớt rau ra, chấm nước mắm pha tỏi ớt, thưởng thức ngay."
+            },
+            "video": "https://www.youtube.com/watch?v=9pj6eO7NKzA",
+            "image": "https://img.youtube.com/vi/9pj6eO7NKzA/maxresdefault.jpg"
+        },
+        {
+            "id": "R43",
+            "if": [
+                "co_rau_ngot",
+                "co_tom"
+            ],
+            "then": "Canh rau ngót nấu tôm",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 50,
+                    "name": "tôm tươi",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "rau ngót",
+                    "unit": "g"
+                },
+                {
+                    "amount": 150,
+                    "name": "nước lọc",
+                    "unit": "ml"
+                },
+                {
+                    "amount": 0.25,
+                    "name": "muối",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.1,
+                    "name": "bột ngọt",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Rửa tôm, bóc vỏ, băm nhỏ nếu tôm lớn.",
+                "b2": "Đun dầu nóng, xào tôm 1-2 phút cho thơm, tôm săn lại.",
+                "b3": "Thêm nước, đun sôi, cho rau ngót vào, nêm muối, bột ngọt vừa ăn.",
+                "b4": "Đun lửa nhỏ 2-3 phút đến khi rau chín mềm, thưởng thức nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=xQzjcGgfEZg",
+            "image": "https://img.youtube.com/vi/xQzjcGgfEZg/maxresdefault.jpg"
+        },
+        {
+            "id": "R44",
+            "if": [
+                "co_mong_to",
+                "co_thit_bo"
+            ],
+            "then": "Canh mồng tơi thịt bò",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 50,
+                    "name": "thịt bò",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "rau mồng tơi",
+                    "unit": "g"
+                },
+                {
+                    "amount": 150,
+                    "name": "nước lọc",
+                    "unit": "ml"
+                },
+                {
+                    "amount": 0.25,
+                    "name": "muối",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Rửa sạch thịt bò, thái nhỏ vừa ăn.",
+                "b2": "Đun dầu nóng, xào thịt bò đến khi săn lại, thơm.",
+                "b3": "Thêm nước, đun sôi, cho rau mồng tơi vào, nêm muối vừa ăn, đun 2-3 phút đến khi rau chín mềm nhưng xanh tươi.",
+                "b4": "Tắt bếp, múc ra bát và thưởng thức nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=K8sFcnW6xIo",
+            "image": "https://img.youtube.com/vi/K8sFcnW6xIo/maxresdefault.jpg"
+        },
+        {
+            "id": "R45",
+            "if": [
+                "co_bi_do",
+                "co_thit_lon"
+            ],
+            "then": "Canh bí đỏ nấu thịt",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 100,
+                    "name": "bí đỏ",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "thịt lợn băm",
+                    "unit": "g"
+                },
+                {
+                    "amount": 150,
+                    "name": "nước lọc",
+                    "unit": "ml"
+                },
+                {
+                    "amount": 0.25,
+                    "name": "muối",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 5,
+                    "name": "hành lá",
+                    "unit": "g"
+                },
+                {
+                    "amount": 0.1,
+                    "name": "tiêu",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Rửa sạch bí đỏ, gọt vỏ, cắt khúc vừa ăn. Thịt lợn băm nhỏ.",
+                "b2": "Đun nước sôi, cho thịt băm vào nấu đến săn lại.",
+                "b3": "Thêm bí đỏ, nêm muối, đun 5-7 phút đến khi bí mềm.",
+                "b4": "Rắc hành lá, tiêu, tắt bếp, múc ra bát và thưởng thức nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=FDrVj0brfeY",
+            "image": "https://img.youtube.com/vi/FDrVj0brfeY/maxresdefault.jpg"
+        },
+        {
+            "id": "R46",
+            "if": [
+                "co_gao",
+                "co_tom"
+            ],
+            "then": "Cháo tôm",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 50,
+                    "name": "gạo tẻ",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "tôm tươi",
+                    "unit": "g"
+                },
+                {
+                    "amount": 300,
+                    "name": "nước lọc",
+                    "unit": "ml"
+                },
+                {
+                    "amount": 5,
+                    "name": "hành ngò",
+                    "unit": "g"
+                },
+                {
+                    "amount": 0.25,
+                    "name": "muối",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "dầu ăn",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Vo sạch gạo, ninh với nước trên lửa vừa 15-20 phút đến khi hạt nở mềm.",
+                "b2": "Tôm bóc vỏ, băm nhỏ, cho vào nồi cháo, nêm muối vừa ăn, đun thêm 5 phút.",
+                "b3": "Rắc hành ngò thái nhỏ, một chút dầu ăn để dậy mùi, tắt bếp.",
+                "b4": "Múc ra bát, thưởng thức khi cháo còn nóng, cảm nhận vị ngọt tự nhiên của tôm."
+            },
+            "video": "https://www.youtube.com/watch?v=Lzgnoxxwv2E",
+            "image": "https://img.youtube.com/vi/Lzgnoxxwv2E/maxresdefault.jpg"
+        },
+        {
+            "id": "R47",
+            "if": [
+                "co_gao",
+                "co_thit_ga"
+            ],
+            "then": "Cháo gà",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 50,
+                    "name": "gạo",
+                    "unit": "g"
+                },
+                {
+                    "amount": 100,
+                    "name": "thịt gà",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "gừng",
+                    "unit": " lát mỏng"
+                },
+                {
+                    "amount": 5,
+                    "name": "hành lá",
+                    "unit": "g"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "muối",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.1,
+                    "name": "tiêu",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Rửa sạch gà, cho vào nồi nước lạnh, thêm gừng, luộc đến khi chín, vớt ra xé nhỏ, giữ nước luộc để nấu cháo.",
+                "b2": "Vo gạo, cho vào nước luộc gà, ninh lửa nhỏ 20-25 phút đến khi cháo nhừ.",
+                "b3": "Cho thịt gà xé vào cháo, nêm muối, tiêu vừa ăn, đun thêm 2-3 phút.",
+                "b4": "Rắc hành lá lên, múc ra bát, thưởng thức khi nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=VxG-tZ6rIV8",
+            "image": "https://img.youtube.com/vi/VxG-tZ6rIV8/maxresdefault.jpg"
+        },
+        {
+            "id": "R48",
+            "if": [
+                "co_gao",
+                "co_ca"
+            ],
+            "then": "Cháo cá",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 50,
+                    "name": "gạo",
+                    "unit": "g"
+                },
+                {
+                    "amount": 100,
+                    "name": "cá",
+                    "unit": "g"
+                },
+                {
+                    "amount": 5,
+                    "name": "hành lá",
+                    "unit": "g"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "muối",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.1,
+                    "name": "tiêu",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Rửa sạch cá, luộc chín, gỡ xương, giữ lại thịt cá.",
+                "b2": "Vo gạo, cho vào nồi nước luộc cá, ninh lửa nhỏ 20-25 phút đến khi cháo nhừ.",
+                "b3": "Cho thịt cá vào, nêm muối, tiêu vừa ăn, đun thêm 2-3 phút.",
+                "b4": "Rắc hành lá, múc ra bát, thưởng thức khi nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=s1tJn0j7IBo",
+            "image": "https://img.youtube.com/vi/s1tJn0j7IBo/hqdefault.jpg"
+        },
+        {
+            "id": "R49",
+            "if": [
+                "co_gao",
+                "co_bo"
+            ],
+            "then": "Cháo bò",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 50,
+                    "name": "gạo",
+                    "unit": "g"
+                },
+                {
+                    "amount": 100,
+                    "name": "thịt bò băm",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "gừng",
+                    "unit": " lát mỏng"
+                },
+                {
+                    "amount": 5,
+                    "name": "hành lá",
+                    "unit": "g"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "muối",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.1,
+                    "name": "tiêu",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Vo gạo, ninh với 300ml nước trên lửa nhỏ đến khi cháo nhừ.",
+                "b2": "Ướp thịt bò băm với gừng thái sợi, muối, tiêu 5 phút.",
+                "b3": "Cho thịt bò vào cháo, khuấy đều, nấu thêm 3-5 phút đến khi thịt chín.",
+                "b4": "Rắc hành lá, múc ra bát, thưởng thức khi còn nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=LyI472YKdjc",
+            "image": "https://img.youtube.com/vi/LyI472YKdjc/maxresdefault.jpg"
+        },
+        {
+            "id": "R50",
+            "if": [
+                "co_gao",
+                "co_cua"
+            ],
+            "then": "Cháo cua",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 50,
+                    "name": "gạo",
+                    "unit": "g"
+                },
+                {
+                    "amount": 100,
+                    "name": "cua",
+                    "unit": "g"
+                },
+                {
+                    "amount": 5,
+                    "name": "hành lá",
+                    "unit": "g"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "nước mắm",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.1,
+                    "name": "tiêu",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Rửa cua sạch, luộc chín, gỡ thịt, giữ nước luộc để nấu cháo.",
+                "b2": "Vo gạo, ninh với nước luộc cua trên lửa nhỏ 20-25 phút đến khi cháo nhừ.",
+                "b3": "Cho thịt cua vào cháo, nêm nước mắm, tiêu vừa ăn, đun thêm 2-3 phút.",
+                "b4": "Rắc hành lá, múc ra bát, thưởng thức khi nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=b0dF5IqHrU0",
+            "image": "https://img.youtube.com/vi/nHJYYn8_hyE/maxresdefault.jpg"
+        },
+        {
+            "id": "R51",
+            "if": [
+                "co_banh_pho",
+                "co_bo"
+            ],
+            "then": "Phở bò",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 100,
+                    "name": "bánh phở",
+                    "unit": "g"
+                },
+                {
+                    "amount": 200,
+                    "name": "xương bò",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "thịt bò tái",
+                    "unit": "g"
+                },
+                {
+                    "amount": 10,
+                    "name": "hành",
+                    "unit": "g"
+                },
+                {
+                    "amount": 0.1,
+                    "name": "tiêu",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Hầm xương bò 1-2 giờ với nước để lấy nước dùng trong.",
+                "b2": "Chần bánh phở qua nước sôi, vớt ra bát.",
+                "b3": "Cho thịt bò tái vào nước dùng sôi, tái vừa ăn.",
+                "b4": "Chan nước dùng lên bánh phở, rắc hành, tiêu, thưởng thức nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=Bv0FLHKnl3w",
+            "image": "https://img.youtube.com/vi/c9GfHgMk1ac/maxresdefault.jpg"
+        },
+        {
+            "id": "R52",
+            "if": [
+                "co_banh_pho",
+                "co_ga"
+            ],
+            "then": "Phở gà",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 100,
+                    "name": "bánh phở",
+                    "unit": "g"
+                },
+                {
+                    "amount": 100,
+                    "name": "thịt gà",
+                    "unit": "g"
+                },
+                {
+                    "amount": 300,
+                    "name": "nước luộc gà",
+                    "unit": "ml"
+                },
+                {
+                    "amount": 5,
+                    "name": "hành lá",
+                    "unit": "g"
+                }
+            ],
+            "recipe": {
+                "b1": "Luộc gà chín, lọc thịt, giữ nước luộc trong để làm nước dùng.",
+                "b2": "Chần bánh phở qua nước sôi, vớt ra bát.",
+                "b3": "Thêm thịt gà xé lên bánh phở, chan nước dùng nóng.",
+                "b4": "Rắc hành lá, thưởng thức khi nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=Ildv1ncLJig",
+            "image": "https://img.youtube.com/vi/Ildv1ncLJig/maxresdefault.jpg"
+        },
+        {
+            "id": "R53",
+            "if": [
+                "co_bun",
+                "co_ca"
+            ],
+            "then": "Bún cá",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 100,
+                    "name": "bún",
+                    "unit": "g"
+                },
+                {
+                    "amount": 100,
+                    "name": "cá",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "cà chua",
+                    "unit": "g"
+                },
+                {
+                    "amount": 10,
+                    "name": "hành",
+                    "unit": "g"
+                },
+                {
+                    "amount": 10,
+                    "name": "rau thơm",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "nước mắm",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Chiên cá đến chín vàng, thái miếng vừa ăn.",
+                "b2": "Phi hành với dầu ăn 30 giây, thêm cà chua xào 2 phút.",
+                "b3": "Đổ nước vào nấu sôi, thêm cá, nêm nước mắm vừa ăn.",
+                "b4": "Cho bún vào tô, chan nước dùng, rắc rau thơm, thưởng thức khi nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=m31J1V6JaA4",
+            "image": "https://img.youtube.com/vi/m31J1V6JaA4/maxresdefault.jpg"
+        },
+        {
+            "id": "R54",
+            "if": [
+                "co_bun",
+                "co_bo"
+            ],
+            "then": "Bún bò Huế",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 100,
+                    "name": "bún",
+                    "unit": "g"
+                },
+                {
+                    "amount": 200,
+                    "name": "xương bò",
+                    "unit": "g"
+                },
+                {
+                    "amount": 30,
+                    "name": "chả bò",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "thịt bò",
+                    "unit": "g"
+                },
+                {
+                    "amount": 2,
+                    "name": "sả",
+                    "unit": "cây"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "mắm ruốc",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Hầm xương bò với sả, ninh 1-2 giờ lấy nước dùng trong.",
+                "b2": "Thêm chả, thịt bò vào nước dùng, nấu vừa chín.",
+                "b3": "Chần bún qua nước sôi, cho vào tô, chan nước dùng.",
+                "b4": "Thưởng thức khi nóng, có thể thêm rau sống nếu thích."
+            },
+            "video": "https://www.youtube.com/watch?v=A_o2qfaTgKs",
+            "image": "https://img.youtube.com/vi/A_o2qfaTgKs/maxresdefault.jpg"
+        },
+        {
+            "id": "R55",
+            "if": [
+                "co_bun",
+                "co_mam_tom"
+            ],
+            "then": "Bún đậu mắm tôm",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 100,
+                    "name": "bún",
+                    "unit": "g"
+                },
+                {
+                    "amount": 100,
+                    "name": "đậu hũ",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "thịt luộc",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "nem rán",
+                    "unit": "cái"
+                },
+                {
+                    "amount": 1,
+                    "name": "mắm tôm",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.25,
+                    "name": "chanh",
+                    "unit": "quả"
+                },
+                {
+                    "amount": 1,
+                    "name": "ớt",
+                    "unit": "trái"
+                }
+            ],
+            "recipe": {
+                "b1": "Chiên đậu hũ vàng giòn, rán nem.",
+                "b2": "Luộc bún qua nước sôi, vớt ra đĩa.",
+                "b3": "Bày bún, đậu, thịt, nem ra đĩa, pha mắm tôm với chanh và ớt.",
+                "b4": "Thưởng thức ngay khi nóng, trộn đều mắm tôm với các món ăn kèm."
+            },
+            "video": "https://www.youtube.com/watch?v=wiy_GKcrkxk",
+            "image": "https://img.youtube.com/vi/wiy_GKcrkxk/maxresdefault.jpg"
+        },
+        {
+            "id": "R56",
+            "if": [
+                "co_mi",
+                "co_bo"
+            ],
+            "then": "Mì xào bò",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 100,
+                    "name": "mì",
+                    "unit": "g"
+                },
+                {
+                    "amount": 100,
+                    "name": "thịt bò",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "rau xào",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                },
+                {
+                    "amount": 1,
+                    "name": "nước tương",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "dầu hào",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Luộc mì vừa chín, vớt ra để ráo.",
+                "b2": "Xào thịt bò với rau trên chảo 3-4 phút đến chín.",
+                "b3": "Cho mì vào đảo đều với thịt và rau, thêm nước tương và dầu hào, xào nhanh tay 2 phút.",
+                "b4": "Múc ra đĩa, thưởng thức khi nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=jZ8OFZt3OzM",
+            "image": "https://img.youtube.com/vi/jZ8OFZt3OzM/maxresdefault.jpg"
+        },
+        {
+            "id": "R57",
+            "if": [
+                "co_mi",
+                "co_tom"
+            ],
+            "then": "Mì xào tôm",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 100,
+                    "name": "mì",
+                    "unit": "g"
+                },
+                {
+                    "amount": 100,
+                    "name": "tôm",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "rau xào",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "muối",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.1,
+                    "name": "tiêu",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "nước tương",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Luộc mì vừa chín, vớt ra để ráo.",
+                "b2": "Xào tôm và rau với dầu ăn 3-4 phút đến chín, nêm muối, tiêu.",
+                "b3": "Cho mì vào đảo nhanh tay với tôm và rau, thêm nước tương, xào đều 1-2 phút.",
+                "b4": "Múc ra đĩa, thưởng thức khi nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=iwx1uxUSdxo",
+            "image": "https://img.youtube.com/vi/iwx1uxUSdxo/maxresdefault.jpg"
+        },
+        {
+            "id": "R58",
+            "if": [
+                "co_mi",
+                "co_trung"
+            ],
+            "then": "Mì trứng chiên giòn",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 100,
+                    "name": "mì",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "trứng",
+                    "unit": "quả"
+                },
+                {
+                    "amount": 50,
+                    "name": "rau củ",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "muối",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Luộc mì vừa chín, vớt ra để ráo.",
+                "b2": "Đánh trứng, xào nhanh với rau củ trên chảo có 1 muỗng canh dầu ăn.",
+                "b3": "Chiên mì trong chảo dầu đến giòn vàng đều.",
+                "b4": "Rưới sốt trứng và rau củ lên trên mì chiên, thưởng thức khi nóng."
+            },
+            "video": "https://www.youtube.com/shorts/75fV0u2F0eA",
+            "image": "https://img.youtube.com/vi/75fV0u2F0eA/maxresdefault.jpg"
+        },
+        {
+            "id": "R59",
+            "if": [
+                "co_mi",
+                "co_ga"
+            ],
+            "then": "Mì gà nấm",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 100,
+                    "name": "mì",
+                    "unit": "g"
+                },
+                {
+                    "amount": 100,
+                    "name": "thịt gà",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "nấm",
+                    "unit": "g"
+                },
+                {
+                    "amount": 5,
+                    "name": "hành, ngò",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "muối, tiêu",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Luộc mì vừa chín, vớt ra để ráo.",
+                "b2": "Xào gà với nấm trên chảo dầu 3-4 phút, nêm muối tiêu vừa ăn.",
+                "b3": "Cho mì vào đảo đều với gà và nấm, đun thêm 1-2 phút.",
+                "b4": "Chan nước dùng nóng nếu thích, rắc hành, ngò, thưởng thức khi nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=9xumYyFQKDQ",
+            "image": "https://img.youtube.com/vi/9xumYyFQKDQ/maxresdefault.jpg"
+        },
+        {
+            "id": "R60",
+            "if": [
+                "co_mi",
+                "co_ca"
+            ],
+            "then": "Mì cá chiên",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 100,
+                    "name": "mì",
+                    "unit": "g"
+                },
+                {
+                    "amount": 100,
+                    "name": "cá",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                },
+                {
+                    "amount": 0.5,
+                    "name": "nước tương",
+                    "unit": "muỗng cà phê"
+                },
+                {
+                    "amount": 5,
+                    "name": "rau thơm",
+                    "unit": "g"
+                }
+            ],
+            "recipe": {
+                "b1": "Chiên cá vàng giòn, thái miếng vừa ăn.",
+                "b2": "Luộc mì vừa chín, để ráo.",
+                "b3": "Xào mì với dầu ăn và nước tương 1-2 phút.",
+                "b4": "Bày mì ra đĩa, đặt cá chiên lên trên, rắc rau thơm, thưởng thức nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=hMbpQKkmzpM",
+            "image": "https://img.youtube.com/vi/hMbpQKkmzpM/maxresdefault.jpg"
+        },
+        {
+            "id": "R61",
+            "if": [
+                "co_banh_my",
+                "co_thit"
+            ],
+            "then": "Bánh mì thịt",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 1,
+                    "name": "bánh mì",
+                    "unit": "cái"
+                },
+                {
+                    "amount": 100,
+                    "name": "thịt",
+                    "unit": "g"
+                },
+                {
+                    "amount": 20,
+                    "name": "dưa leo",
+                    "unit": "g"
+                },
+                {
+                    "amount": 10,
+                    "name": "pate",
+                    "unit": "g"
+                },
+                {
+                    "amount": 5,
+                    "name": "rau thơm",
+                    "unit": "g"
+                },
+                {
+                    "amount": 5,
+                    "name": "tương ớt",
+                    "unit": "ml"
+                }
+            ],
+            "recipe": {
+                "b1": "Cắt bánh mì, phết pate bên trong.",
+                "b2": "Kẹp thịt đã nấu chín, dưa leo thái lát, rau thơm.",
+                "b3": "Chan thêm tương ớt vừa ăn.",
+                "b4": "Thưởng thức khi bánh mì còn giòn, ăn kèm nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=5dX-hXxKM8E",
+            "image": "https://img.youtube.com/vi/5dX-hXxKM8E/maxresdefault.jpg"
+        },
+        {
+            "id": "R62",
+            "if": [
+                "co_banh_my",
+                "co_trung"
+            ],
+            "then": "Bánh mì trứng",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 1,
+                    "name": "bánh mì",
+                    "unit": "cái"
+                },
+                {
+                    "amount": 1,
+                    "name": "trứng",
+                    "unit": "quả"
+                },
+                {
+                    "amount": 20,
+                    "name": "dưa leo",
+                    "unit": "g"
+                },
+                {
+                    "amount": 5,
+                    "name": "rau mùi",
+                    "unit": "g"
+                },
+                {
+                    "amount": 5,
+                    "name": "tương ớt",
+                    "unit": "ml"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Rán trứng vừa chín tới.",
+                "b2": "Cắt bánh mì, kẹp trứng vào.",
+                "b3": "Thêm dưa leo, rau mùi, rưới tương ớt.",
+                "b4": "Thưởng thức nóng giòn."
+            },
+            "video": "https://www.youtube.com/watch?v=CSruC_f2Zrw",
+            "image": "https://img.youtube.com/vi/CSruC_f2Zrw/maxresdefault.jpg"
+        },
+        {
+            "id": "R63",
+            "if": [
+                "co_banh_my",
+                "co_pate"
+            ],
+            "then": "Bánh mì pate",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 1,
+                    "name": "bánh mì",
+                    "unit": "cái"
+                },
+                {
+                    "amount": 20,
+                    "name": "pate",
+                    "unit": "g"
+                },
+                {
+                    "amount": 10,
+                    "name": "dưa chua",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "ớt",
+                    "unit": "trái"
+                },
+                {
+                    "amount": 5,
+                    "name": "rau thơm",
+                    "unit": "g"
+                }
+            ],
+            "recipe": {
+                "b1": "Phết pate lên bánh mì nóng.",
+                "b2": "Thêm dưa chua, ớt thái lát, rau thơm.",
+                "b3": "Đậy bánh lại, ấn nhẹ để thấm gia vị.",
+                "b4": "Ăn nóng để cảm nhận vị pate thơm ngon."
+            },
+            "video": "https://www.youtube.com/watch?v=qDgMARnOtYo",
+            "image": "https://img.youtube.com/vi/qDgMARnOtYo/maxresdefault.jpg"
+        },
+        {
+            "id": "R64",
+            "if": [
+                "co_banh_my",
+                "co_xiu_mai"
+            ],
+            "then": "Bánh mì xíu mại",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 1,
+                    "name": "bánh mì",
+                    "unit": "cái"
+                },
+                {
+                    "amount": 2,
+                    "name": "xíu mại",
+                    "unit": "cái"
+                },
+                {
+                    "amount": 30,
+                    "name": "sốt cà chua",
+                    "unit": "ml"
+                },
+                {
+                    "amount": 5,
+                    "name": "rau thơm",
+                    "unit": "g"
+                }
+            ],
+            "recipe": {
+                "b1": "Nấu xíu mại trong sốt cà chua 5 phút.",
+                "b2": "Cắt bánh mì, đặt xíu mại sốt cà chua lên.",
+                "b3": "Rắc thêm rau thơm.",
+                "b4": "Ăn nóng, thưởng thức vị mềm xíu mại với bánh mì giòn."
+            },
+            "video": "https://www.youtube.com/watch?v=tHuv1tc0kJs",
+            "image": "https://img.youtube.com/vi/tHuv1tc0kJs/hqdefault.jpg"
+        },
+        {
+            "id": "R65",
+            "if": [
+                "co_banh_my",
+                "co_bo"
+            ],
+            "then": "Bánh mì bơ tỏi",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 1,
+                    "name": "bánh mì",
+                    "unit": "cái"
+                },
+                {
+                    "amount": 10,
+                    "name": "bơ",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "tỏi băm",
+                    "unit": "tép"
+                }
+            ],
+            "recipe": {
+                "b1": "Phết bơ tỏi lên bánh mì.",
+                "b2": "Nướng bánh mì trên chảo hoặc lò đến vàng giòn.",
+                "b3": "Thưởng thức nóng, cảm nhận vị bơ thơm và tỏi nồng.",
+                "b4": ""
+            },
+            "video": "https://www.youtube.com/watch?v=2KIqxpGdBU8",
+            "image": "https://img.youtube.com/vi/2KIqxpGdBU8/hqdefault.jpg"
+        },
+        {
+            "id": "R66",
+            "if": [
+                "co_xoi",
+                "co_ga"
+            ],
+            "then": "Xôi gà",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "xôi nếp",
+                    "unit": "g"
+                },
+                {
+                    "amount": 100,
+                    "name": "thịt gà",
+                    "unit": "g"
+                },
+                {
+                    "amount": 5,
+                    "name": "hành phi",
+                    "unit": "g"
+                },
+                {
+                    "amount": 5,
+                    "name": "mỡ hành",
+                    "unit": "ml"
+                }
+            ],
+            "recipe": {
+                "b1": "Đồ xôi chín mềm.",
+                "b2": "Xé thịt gà, phi hành thơm, trộn với xôi.",
+                "b3": "Thêm mỡ hành, trộn đều.",
+                "b4": "Thưởng thức khi xôi còn nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=DqlRiSYc6h0",
+            "image": "https://img.youtube.com/vi/DqlRiSYc6h0/hqdefault.jpg"
+        },
+        {
+            "id": "R67",
+            "if": [
+                "co_xoi",
+                "co_xe"
+            ],
+            "then": "Xôi xéo",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "xôi nếp",
+                    "unit": "g"
+                },
+                {
+                    "amount": 30,
+                    "name": "đậu xanh nghiền",
+                    "unit": "g"
+                },
+                {
+                    "amount": 5,
+                    "name": "mỡ hành",
+                    "unit": "ml"
+                },
+                {
+                    "amount": 5,
+                    "name": "hành phi",
+                    "unit": "g"
+                }
+            ],
+            "recipe": {
+                "b1": "Đồ xôi nếp vừa chín, giữ nóng.",
+                "b2": "Rải đậu xanh nghiền lên trên xôi.",
+                "b3": "Chan mỡ hành, rắc hành phi.",
+                "b4": "Thưởng thức nóng để cảm nhận vị bùi, thơm."
+            },
+            "video": "https://www.youtube.com/watch?v=udUgaFFiA6M",
+            "image": "https://img.youtube.com/vi/udUgaFFiA6M/hqdefault.jpg"
+        },
+        {
+            "id": "R68",
+            "if": [
+                "co_xoi",
+                "co_thit_heo"
+            ],
+            "then": "Xôi mặn",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "xôi nếp",
+                    "unit": "g"
+                },
+                {
+                    "amount": 30,
+                    "name": "chả lụa",
+                    "unit": "g"
+                },
+                {
+                    "amount": 30,
+                    "name": "lạp xưởng",
+                    "unit": "g"
+                },
+                {
+                    "amount": 2,
+                    "name": "trứng cút",
+                    "unit": "quả"
+                },
+                {
+                    "amount": 5,
+                    "name": "hành phi",
+                    "unit": "g"
+                }
+            ],
+            "recipe": {
+                "b1": "Đồ xôi trắng vừa chín.",
+                "b2": "Chuẩn bị các món ăn kèm: chả lụa, lạp xưởng, trứng cút luộc.",
+                "b3": "Bày xôi ra đĩa, đặt các món ăn kèm lên, rắc hành phi.",
+                "b4": "Thưởng thức khi xôi còn nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=9tleHdyq1i0",
+            "image": "https://img.youtube.com/vi/9tleHdyq1i0/hqdefault.jpg"
+        },
+        {
+            "id": "R69",
+            "if": [
+                "co_xoi",
+                "co_dau_phong"
+            ],
+            "then": "Xôi đậu phộng",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "xôi nếp",
+                    "unit": "g"
+                },
+                {
+                    "amount": 30,
+                    "name": "đậu phộng rang",
+                    "unit": "g"
+                },
+                {
+                    "amount": 5,
+                    "name": "muối mè",
+                    "unit": "g"
+                }
+            ],
+            "recipe": {
+                "b1": "Đồ xôi nếp vừa chín, để nóng.",
+                "b2": "Rắc đậu phộng rang đều lên xôi.",
+                "b3": "Thêm muối mè, trộn nhẹ để thấm gia vị.",
+                "b4": "Thưởng thức khi xôi còn nóng, giữ độ dẻo và bùi của đậu phộng."
+            },
+            "video": "https://www.youtube.com/watch?v=JIUxwCV_lM8",
+            "image": "https://img.youtube.com/vi/JIUxwCV_lM8/hqdefault.jpg"
+        },
+        {
+            "id": "R70",
+            "if": [
+                "co_xoi",
+                "co_dua"
+            ],
+            "then": "Xôi dừa",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 150,
+                    "name": "xôi nếp",
+                    "unit": "g"
+                },
+                {
+                    "amount": 30,
+                    "name": "dừa nạo",
+                    "unit": "g"
+                },
+                {
+                    "amount": 5,
+                    "name": "mè",
+                    "unit": "g"
+                },
+                {
+                    "amount": 5,
+                    "name": "đường",
+                    "unit": "g"
+                }
+            ],
+            "recipe": {
+                "b1": "Đồ xôi chín, để nóng.",
+                "b2": "Trộn dừa nạo, mè và đường với xôi.",
+                "b3": "Đảo đều để xôi ngấm đường và dừa thơm.",
+                "b4": "Thưởng thức khi xôi còn nóng, ngọt và béo tự nhiên."
+            },
+            "video": "https://www.youtube.com/watch?v=u42G_gaedxI",
+            "image": "https://img.youtube.com/vi/u42G_gaedxI/hqdefault.jpg"
+        },
+        {
+            "id": "R71",
+            "if": [
+                "co_banh_cuon",
+                "co_thit_bam"
+            ],
+            "then": "Bánh cuốn thịt băm",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 50,
+                    "name": "bột bánh cuốn",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "thịt băm",
+                    "unit": "g"
+                },
+                {
+                    "amount": 5,
+                    "name": "hành phi",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng canh"
+                },
+                {
+                    "amount": 10,
+                    "name": "nước mắm pha",
+                    "unit": "ml"
+                }
+            ],
+            "recipe": {
+                "b1": "Tráng bột mỏng trên chảo hấp, chuẩn bị thịt băm xào chín với dầu ăn và gia vị.",
+                "b2": "Cho thịt băm vào giữa, cuộn bánh lại.",
+                "b3": "Rắc hành phi lên trên bánh cuốn.",
+                "b4": "Ăn kèm nước mắm pha chua ngọt."
+            },
+            "video": "https://www.youtube.com/watch?v=1InuluyRWSc",
+            "image": "https://img.youtube.com/vi/1InuluyRWSc/hqdefault.jpg"
+        },
+        {
+            "id": "R72",
+            "if": [
+                "co_banh_cuon",
+                "co_trung"
+            ],
+            "then": "Bánh cuốn trứng",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 50,
+                    "name": "bột bánh cuốn",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "trứng",
+                    "unit": "quả"
+                },
+                {
+                    "amount": 20,
+                    "name": "nấm",
+                    "unit": "g"
+                },
+                {
+                    "amount": 5,
+                    "name": "hành",
+                    "unit": "g"
+                },
+                {
+                    "amount": 10,
+                    "name": "nước mắm chua ngọt",
+                    "unit": "ml"
+                }
+            ],
+            "recipe": {
+                "b1": "Tráng bột mỏng, đập trứng vào tráng cùng, cho nấm và hành vào.",
+                "b2": "Cuộn bánh vừa tráng, giữ nguyên nhân bên trong.",
+                "b3": "Ăn kèm nước mắm chua ngọt để tăng vị đậm đà.",
+                "b4": ""
+            },
+            "video": "https://www.youtube.com/watch?v=QG-Jz9Sh64o&pp=ygUQI2JhbmhjdW9ubGFuZ3Nvbg%3D%3D",
+            "image": "https://img.youtube.com/vi/QG-Jz9Sh64o/hqdefault.jpg"
+        },
+        {
+            "id": "R73",
+            "if": [
+                "co_banh_cuon",
+                "co_tom"
+            ],
+            "then": "Bánh cuốn tôm",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 50,
+                    "name": "bột bánh cuốn",
+                    "unit": "g"
+                },
+                {
+                    "amount": 50,
+                    "name": "tôm xay hấp chín",
+                    "unit": "g"
+                },
+                {
+                    "amount": 5,
+                    "name": "rau thơm",
+                    "unit": "g"
+                },
+                {
+                    "amount": 10,
+                    "name": "nước mắm chua ngọt",
+                    "unit": "ml"
+                }
+            ],
+            "recipe": {
+                "b1": "Tráng bột mỏng, đặt tôm xay đã hấp chín vào giữa.",
+                "b2": "Cuộn bánh lại, giữ nhân tôm bên trong.",
+                "b3": "Ăn kèm rau thơm và nước mắm chua ngọt."
+            },
+            "video": "https://www.youtube.com/watch?v=2A8PtT7YsBI",
+            "image": "https://img.youtube.com/vi/2A8PtT7YsBI/maxresdefault.jpg"
+        },
+        {
+            "id": "R74",
+            "if": [
+                "co_banh_cuon",
+                "co_moc"
+            ],
+            "then": "Bánh cuốn mộc nhĩ",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 50,
+                    "name": "bột bánh cuốn",
+                    "unit": "g"
+                },
+                {
+                    "amount": 20,
+                    "name": "mộc nhĩ",
+                    "unit": "g"
+                },
+                {
+                    "amount": 30,
+                    "name": "thịt băm",
+                    "unit": "g"
+                },
+                {
+                    "amount": 5,
+                    "name": "hành phi",
+                    "unit": "g"
+                },
+                {
+                    "amount": 10,
+                    "name": "nước mắm",
+                    "unit": "ml"
+                }
+            ],
+            "recipe": {
+                "b1": "Trộn mộc nhĩ đã băm với thịt băm và hành phi.",
+                "b2": "Tráng bột mỏng, cho hỗn hợp nhân vào giữa, cuộn lại.",
+                "b3": "Chan nước mắm vừa ăn lên bánh cuốn, thưởng thức nóng."
+            },
+            "video": "https://www.youtube.com/watch?v=nI4MwDLqt3w",
+            "image": "https://img.youtube.com/vi/nI4MwDLqt3w/hqdefault.jpg"
+        },
+        {
+            "id": "R75",
+            "if": [
+                "co_banh_cuon",
+                "co_ca_chua"
+            ],
+            "then": "Bánh cuốn cà chua lạ miệng",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 50,
+                    "name": "bột bánh cuốn",
+                    "unit": "g"
+                },
+                {
+                    "amount": 30,
+                    "name": "cà chua",
+                    "unit": "g"
+                },
+                {
+                    "amount": 5,
+                    "name": "rau sống",
+                    "unit": "g"
+                },
+                {
+                    "amount": 1,
+                    "name": "dầu ăn",
+                    "unit": "muỗng cà phê"
+                }
+            ],
+            "recipe": {
+                "b1": "Thêm nước cà chua xay vào bột trước khi tráng bánh để tạo màu đỏ tự nhiên.",
+                "b2": "Tráng bánh mỏng, cuộn lại vừa ăn.",
+                "b3": "Ăn kèm rau sống để tăng vị tươi mát."
+            },
+            "video": "https://www.youtube.com/watch?v=I8txiNLjrIU",
+            "image": "https://img.youtube.com/vi/I8txiNLjrIU/maxresdefault.jpg"
+        },
+        {
+            "id": "R76",
+            "if": [
+                "co_chao",
+                "co_thit_ga"
+            ],
+            "then": "Cháo gà xé phay",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": 50,
+                    "name": "gạo",
+                    "unit": "g"
+                },
+                {
+                    "amount": 100,
+                    "name": "thịt gà",
+                    "unit": "g"
+                },
+                {
+                    "amount": 2,
+                    "name": "hành, gừng, tiêu",
+                    "unit": "g mỗi loại"
+                },
+                {
+                    "amount": 200,
+                    "name": "nước dùng gà",
+                    "unit": "ml"
+                }
+            ],
+            "recipe": {
+                "b1": "Nấu gạo với nước dùng gà thành cháo sánh vừa.",
+                "b2": "Luộc gà, xé nhỏ phay.",
+                "b3": "Thêm thịt gà xé, hành, gừng, tiêu vào cháo, nấu 2-3 phút.",
+                "b4": "Thưởng thức khi còn nóng để giữ vị ngọt thịt và thơm mùi gia vị."
+            },
+            "video": "https://www.youtube.com/watch?v=AyD_AtSMzAA&t=4s",
+            "image": "https://img.youtube.com/vi/AyD_AtSMzAA/hqdefault.jpg"
+        },
+        {
+            "id": "R77",
+            "if": [
+                "co_chao",
+                "co_thit_bo"
+            ],
+            "then": "Cháo bò bằm",
+            "serving": 1,
+            "ingredients": [],
+            "recipe": "Nấu cháo loãng, thêm thịt bò bằm, hành, tiêu, nêm mắm vừa ăn.",
+            "video": "https://www.youtube.com/watch?v=vCDV8L5TuL0",
+            "image": "https://img.youtube.com/vi/vCDV8L5TuL0/maxresdefault.jpg"
+        },
+        {
+            "id": "R78",
+            "if": [
+                "co_chao",
+                "co_tom"
+            ],
+            "then": "Cháo tôm hành",
+            "serving": 1,
+            "ingredients": [],
+            "recipe": "Nấu cháo gạo, cho tôm vào khuấy đều, thêm hành lá, tiêu khi ăn.",
+            "video": "https://www.youtube.com/watch?v=bNqHYdxCW2E",
+            "image": "https://img.youtube.com/vi/bNqHYdxCW2E/maxresdefault.jpg"
+        },
+        {
+            "id": "R79",
+            "if": [
+                "co_chao",
+                "co_ca"
+            ],
+            "then": "Cháo cá hồi",
+            "serving": 1,
+            "ingredients": [],
+            "recipe": "Luộc cá hồi, cho vào cháo, nêm muối, hành, tiêu, gừng.",
+            "video": "https://www.youtube.com/watch?v=T4nRnSrNwjk",
+            "image": "https://img.youtube.com/vi/T4nRnSrNwjk/maxresdefault.jpg"
+        },
+        {
+            "id": "R80",
+            "if": [
+                "co_chao",
+                "co_cua"
+            ],
+            "then": "Cháo cua đồng",
+            "serving": 1,
+            "ingredients": [],
+            "recipe": "Lọc thịt cua, cho vào cháo, thêm hành, tiêu, ăn nóng.",
+            "video": "https://www.youtube.com/watch?v=zPk0aNqLWwU",
+            "image": "https://img.youtube.com/vi/zPk0aNqLWwU/maxresdefault.jpg"
+        },
+        {
+            "id": "R81",
+            "if": [
+                "co_banh_trang",
+                "co_thit_heo"
+            ],
+            "then": "Bánh tráng cuốn thịt heo",
+            "serving": 1,
+            "ingredients": [],
+            "recipe": "Luộc thịt heo, cắt lát, cuốn cùng rau sống, bánh tráng, chấm mắm nêm.",
+            "video": "https://www.youtube.com/watch?v=u8nLEqvZ7c4",
+            "image": "https://img.youtube.com/vi/u8nLEqvZ7c4/maxresdefault.jpg"
+        },
+        {
+            "id": "R82",
+            "if": [
+                "co_banh_trang",
+                "co_tom"
+            ],
+            "then": "Bánh tráng tôm thịt",
+            "serving": 1,
+            "ingredients": [],
+            "recipe": "Cuốn tôm, thịt, rau, bún trong bánh tráng, chấm nước mắm chua ngọt.",
+            "video": "https://www.youtube.com/watch?v=F0rH5UX2Nqo",
+            "image": "https://img.youtube.com/vi/F0rH5UX2Nqo/maxresdefault.jpg"
+        },
+        {
+            "id": "R83",
+            "if": [
+                "co_banh_trang",
+                "co_trung"
+            ],
+            "then": "Bánh tráng nướng trứng",
+            "serving": 1,
+            "ingredients": [],
+            "recipe": "Tráng bánh tráng trên than, đập trứng, thêm hành, xúc xích, nướng giòn.",
+            "video": "https://www.youtube.com/watch?v=vhZ5R0R5zCo",
+            "image": "https://img.youtube.com/vi/vhZ5R0R5zCo/maxresdefault.jpg"
+        },
+        {
+            "id": "R84",
+            "if": [
+                "co_banh_trang",
+                "co_bo"
+            ],
+            "then": "Bánh tráng bơ",
+            "serving": 1,
+            "ingredients": [],
+            "recipe": "Trộn bánh tráng với bơ, muối tôm, hành phi, trứng cút.",
+            "video": "https://www.youtube.com/watch?v=K8YS-xk3TIg",
+            "image": "https://img.youtube.com/vi/K8YS-xk3TIg/maxresdefault.jpg"
+        },
+        {
+            "id": "R85",
+            "if": [
+                "co_banh_trang",
+                "co_xa_te"
+            ],
+            "then": "Bánh tráng sa tế",
+            "serving": 1,
+            "ingredients": [],
+            "recipe": "Trộn bánh tráng với sa tế, muối, tôm khô, hành phi, bò khô.",
+            "video": "https://www.youtube.com/watch?v=9RvPvL4Hx1o",
+            "image": "https://img.youtube.com/vi/9RvPvL4Hx1o/maxresdefault.jpg"
+        },
+        {
+            "id": "R86",
+            "if": [
+                "co_banh_xeo",
+                "co_tom"
+            ],
+            "then": "Bánh xèo tôm",
+            "serving": 1,
+            "ingredients": [],
+            "recipe": "Pha bột bánh xèo, đổ vào chảo, cho tôm, giá, hành, chiên vàng giòn.",
+            "video": "https://www.youtube.com/watch?v=fpXKGXW3oXM",
+            "image": "https://img.youtube.com/vi/fpXKGXW3oXM/maxresdefault.jpg"
+        },
+        {
+            "id": "R87",
+            "if": [
+                "co_banh_xeo",
+                "co_thit_heo"
+            ],
+            "then": "Bánh xèo thịt heo",
+            "serving": 1,
+            "ingredients": [],
+            "recipe": "Đổ bột bánh xèo, cho thịt heo, giá, hành, chiên giòn, ăn kèm rau sống.",
+            "video": "https://www.youtube.com/watch?v=lKF-L1S6Cew",
+            "image": "https://img.youtube.com/vi/lKF-L1S6Cew/maxresdefault.jpg"
+        },
+        {
+            "id": "R88",
+            "if": [
+                "co_banh_xeo",
+                "co_muc"
+            ],
+            "then": "Bánh xèo mực",
+            "serving": 1,
+            "ingredients": [],
+            "recipe": "Đổ bột bánh xèo, cho mực, giá, chiên vàng, chấm nước mắm chua ngọt.",
+            "video": "https://www.youtube.com/watch?v=QiD_KBFey_w",
+            "image": "https://img.youtube.com/vi/QiD_KBFey_w/maxresdefault.jpg"
+        },
+        {
+            "id": "R89",
+            "if": [
+                "co_banh_xeo",
+                "co_bo"
+            ],
+            "then": "Bánh xèo bò",
+            "serving": 1,
+            "ingredients": [],
+            "recipe": "Xào bò, đổ vào bánh xèo, thêm giá, chiên giòn, ăn kèm rau thơm.",
+            "video": "https://www.youtube.com/watch?v=QSfAGvqFcvQ",
+            "image": "https://img.youtube.com/vi/QSfAGvqFcvQ/maxresdefault.jpg"
+        },
+        {
+            "id": "R90",
+            "if": [
+                "co_banh_xeo",
+                "co_ca"
+            ],
+            "then": "Bánh xèo cá",
+            "serving": 1,
+            "ingredients": [],
+            "recipe": "Cho cá cắt nhỏ vào nhân bánh xèo, chiên vàng giòn, chấm nước mắm.",
+            "video": "https://www.youtube.com/watch?v=7NHwCHqKHnk",
+            "image": "https://img.youtube.com/vi/7NHwCHqKHnk/maxresdefault.jpg"
+        },
+        {
+            "id": "R91",
+            "if": [
+                "co_banh_bot_loc",
+                "co_tom"
+            ],
+            "then": "Bánh bột lọc tôm",
+            "serving": 1,
+            "ingredients": [],
+            "recipe": "Nhào bột lọc, cho tôm rim vào giữa, gói lá chuối, hấp chín.",
+            "video": "https://www.youtube.com/watch?v=fpXKGXW3oXM",
+            "image": "https://img.youtube.com/vi/fpXKGXW3oXM/maxresdefault.jpg"
+        },
+        {
+            "id": "R92",
+            "if": [
+                "co_banh_bot_loc",
+                "co_thit"
+            ],
+            "then": "Bánh bột lọc thịt",
+            "serving": 1,
+            "ingredients": [],
+            "recipe": "Nhân thịt băm xào, gói trong bột lọc, hấp 15 phút, ăn chấm mắm.",
+            "video": "https://www.youtube.com/watch?v=lKF-L1S6Cew",
+            "image": "https://img.youtube.com/vi/lKF-L1S6Cew/maxresdefault.jpg"
+        },
+        {
+            "id": "R93",
+            "if": [
+                "co_banh_bot_loc",
+                "co_dua"
+            ],
+            "then": "Bánh bột lọc nhân dừa",
+            "serving": 1,
+            "ingredients": [],
+            "recipe": "Trộn dừa nạo với đường, gói trong bột lọc, hấp chín, ăn ngọt.",
+            "video": "https://www.youtube.com/watch?v=QiD_KBFey_w",
+            "image": "https://img.youtube.com/vi/QiD_KBFey_w/maxresdefault.jpg"
+        },
+        {
+            "id": "R94",
+            "if": [
+                "co_banh_bot_loc",
+                "co_dau_xanh"
+            ],
+            "then": "Bánh bột lọc đậu xanh",
+            "serving": 1,
+            "ingredients": [],
+            "recipe": "Nhân đậu xanh hấp, gói trong bột lọc, hấp chín, ăn kèm nước cốt dừa.",
+            "video": "https://www.youtube.com/watch?v=sZdZaXIOQik",
+            "image": "https://img.youtube.com/vi/sZdZaXIOQik/maxresdefault.jpg"
+        },
+        {
+            "id": "R95",
+            "if": [
+                "co_banh_bot_loc",
+                "co_bo"
+            ],
+            "then": "Bánh bột lọc bơ tỏi",
+            "serving": 1,
+            "ingredients": [],
+            "recipe": "Sau khi hấp chín, phi bơ tỏi rưới lên bánh lọc, dậy mùi thơm.",
+            "video": "https://www.youtube.com/watch?v=oEY8uzQUo7Y",
+            "image": "https://img.youtube.com/vi/oEY8uzQUo7Y/maxresdefault.jpg"
+        },
+        {
+            "id": "R96",
+            "if": [
+                "co_banh_beo",
+                "co_tom"
+            ],
+            "then": "Bánh bèo tôm cháy",
+            "serving": 1,
+            "ingredients": [],
+            "recipe": "Đổ bột bánh bèo vào chén, hấp chín, rắc tôm cháy, hành phi, chan nước mắm.",
+            "video": "https://www.youtube.com/watch?v=X8DX5fnzqMk",
+            "image": "https://img.youtube.com/vi/X8DX5fnzqMk/maxresdefault.jpg"
+        },
+        {
+            "id": "R97",
+            "if": [
+                "co_banh_beo",
+                "co_thit"
+            ],
+            "then": "Bánh bèo thịt bằm",
+            "serving": 1,
+            "ingredients": [],
+            "recipe": "Làm bánh bèo hấp, thêm thịt bằm xào, rắc hành phi, chan nước mắm.",
+            "video": "https://www.youtube.com/watch?v=NghS5I2bpK0",
+            "image": "https://img.youtube.com/vi/NghS5I2bpK0/maxresdefault.jpg"
+        },
+        {
+            "id": "R98",
+            "if": [
+                "co_banh_beo",
+                "co_bo"
+            ],
+            "then": "Bánh bèo bơ hành",
+            "serving": 1,
+            "ingredients": [],
+            "recipe": "Phi hành lá với bơ, rưới lên bánh bèo vừa hấp chín, ăn nóng.",
+            "video": "https://www.youtube.com/watch?v=7c8cVQi0_68",
+            "image": "https://img.youtube.com/vi/7c8cVQi0_68/maxresdefault.jpg"
+        },
+        {
+            "id": "R99",
+            "if": [
+                "co_banh_beo",
+                "co_dua"
+            ],
+            "then": "Bánh bèo ngọt dừa",
+            "serving": 1,
+            "ingredients": [],
+            "recipe": "Bánh bèo hấp chín, rưới nước cốt dừa, thêm mè rang, đường.",
+            "video": "https://www.youtube.com/watch?v=WfKGz7XKpWk",
+            "image": "https://img.youtube.com/vi/WfKGz7XKpWk/maxresdefault.jpg"
+        },
+        {
+            "id": "R100",
+            "if": [
+                "co_banh_beo",
+                "co_toi"
+            ],
+            "then": "Bánh bèo mắm tỏi",
+            "serving": 1,
+            "ingredients": [],
+            "recipe": "Chan nước mắm tỏi ớt pha chua ngọt lên bánh bèo, ăn cùng hành phi.",
+            "video": "https://www.youtube.com/watch?v=RbmIxTXKGPY",
+            "image": "https://img.youtube.com/vi/RbmIxTXKGPY/maxresdefault.jpg"
+        },
+        {
+            "id": "R101",
+            "if": [
+                "co_thit_ga",
+                "co_thit_lon"
+            ],
+            "then": "gà và lợn",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": "1",
+                    "name": "thịt gà",
+                    "unit": "con"
+                },
+                {
+                    "amount": "2",
+                    "name": "thịt lợn",
+                    "unit": "con"
+                }
+            ],
+            "recipe": "lợn luộc, gà luộc",
+            "video": "",
+            "image": ""
+        },
+        {
+            "id": "R102",
+            "if": [
+                "\"co_thit_ga\"\"co_bo\""
+            ],
+            "then": "gà bơ",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": "1",
+                    "name": "bơ",
+                    "unit": "bánh"
+                }
+            ],
+            "recipe": "",
+            "video": "",
+            "image": ""
+        },
+        {
+            "id": "R105",
+            "if": [
+                ""
+            ],
+            "then": "bơ tôm",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": "",
+                    "name": "",
+                    "unit": ""
+                }
+            ],
+            "recipe": {
+                "b1": "Rửa sạch thịt gà, cắt miếng vừa ăn.",
+                "b2": "Gừng cạo vỏ, thái sợi; tỏi băm nhỏ.",
+                "b3": "Ướp gà với gừng, tỏi, nước mắm, đường trong 30 phút.",
+                "b4": "Bắc nồi lên bếp, phi tỏi với dầu ăn thơm.",
+                "b5": "Cho gà vào xào săn 5-7 phút.",
+                "b6": "Đổ nước vừa ngập gà, kho nhỏ lửa 20 phút đến khi nước sệt và gà thấm gia vị.",
+                "b7": "Nêm lại nếu cần, rắc hành lá, múc ra đĩa."
+            },
+            "video": "",
+            "image": ""
+        },
+        {
+            "id": "R122",
+            "if": [
+                "co_bo"
+            ],
+            "then": "bơ",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": "",
+                    "name": "",
+                    "unit": ""
+                }
+            ],
+            "recipe": "",
+            "video": "",
+            "image": ""
+        },
+        {
+            "id": "R123",
+            "if": [
+                "co_thit_ga",
+                "co_banh_my"
+            ],
+            "then": "gà lôi",
+            "serving": 1,
+            "ingredients": [
+                {
+                    "amount": "",
+                    "name": "",
+                    "unit": ""
+                }
+            ],
+            "recipe": "ádasdasd",
+            "video": "",
+            "image": ""
+        }
+    ]
 }

@@ -4,12 +4,25 @@ import "../styles/UserPage.css";
 export default function UserPage() {
   const [ingredients, setIngredients] = useState("");
   const [result, setResult] = useState(null);
+  const [servings, setServings] = useState(1);
   const [goal, setGoal] = useState("");
   const [backwardResult, setBackwardResult] = useState([]);
   const [synonyms, setSynonyms] = useState({});
   const [ingredientNames, setIngredientNames] = useState({});
   const [loading, setLoading] = useState(false);
   const [activeTab, setActiveTab] = useState("forward");
+  const [modalOpen, setModalOpen] = useState(false);
+  const [modalSrc, setModalSrc] = useState("");
+
+  const openModal = (src) => {
+    setModalSrc(src);
+    setModalOpen(true);
+  };
+
+  const closeModal = () => {
+    setModalOpen(false);
+    setModalSrc("");
+  };
 
   useEffect(() => {
     fetch("/synonyms.json")
@@ -25,6 +38,15 @@ export default function UserPage() {
       .catch(() => console.warn("Không thể tải ingredient_names.json"));
   }, []);
 
+  // close modal on Esc
+  useEffect(() => {
+    function onKey(e) {
+      if (e.key === "Escape") closeModal();
+    }
+    if (modalOpen) window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [modalOpen]);
+
   const toVietnamese = (key) => {
     if (!key) return key;
     if (ingredientNames && ingredientNames[key]) return ingredientNames[key];
@@ -39,7 +61,31 @@ export default function UserPage() {
   const handleSuggest = async () => {
     setLoading(true);
     try {
-      const res = await fetch("/api/suggest", {
+      // Try health check first (supports dev proxy). If health fails, fall back to direct backend URL.
+      const BACKEND_FALLBACK = "http://127.0.0.1:5000";
+
+      async function tryFetch(path, options) {
+        // First try relative path (works when CRA proxy is configured)
+        try {
+          const r = await fetch(path, options);
+          return r;
+        } catch (e) {
+          // fallback to absolute backend address
+          const url = BACKEND_FALLBACK + path;
+          const r2 = await fetch(url, options);
+          return r2;
+        }
+      }
+
+      // health check
+      try {
+        const h = await tryFetch("/api/health", { method: "GET" });
+        if (!h.ok) throw new Error("health check failed");
+      } catch (err) {
+        throw new Error("Không thể kết nối tới server Flask. Hãy đảm bảo backend đang chạy (python backend/app.py).");
+      }
+
+      const res = await tryFetch("/api/suggest", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -47,13 +93,20 @@ export default function UserPage() {
             .split(/[,;\n]/)
             .map((i) => i.trim())
             .filter(Boolean),
+          servings,
         }),
       });
+
+      if (!res.ok) {
+        const txt = await res.text();
+        throw new Error(`Server lỗi: ${res.status} ${txt}`);
+      }
+
       const data = await res.json();
       setResult(data);
     } catch (error) {
       console.error("Lỗi:", error);
-      setResult({ error: "Không thể kết nối tới server Flask." });
+      setResult({ error: error.message || "Không thể kết nối tới server Flask." });
     } finally {
       setLoading(false);
     }
@@ -68,7 +121,7 @@ export default function UserPage() {
       const res = await fetch("/api/backward", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ goal }),
+        body: JSON.stringify({ goal, servings }),
       });
       const data = await res.json();
       if (res.ok) setBackwardResult(data);
@@ -116,6 +169,20 @@ export default function UserPage() {
                 onChange={(e) => setIngredients(e.target.value)}
               />
 
+              <div className="servings-input" style={{ marginTop: 8, marginBottom: 8 }}>
+                <label style={{ marginRight: 8 }}>Số người:</label>
+                <input
+                  type="number"
+                  min={1}
+                  value={servings}
+                  onChange={(e) => {
+                    const v = parseInt(e.target.value, 10);
+                    setServings(isNaN(v) || v < 1 ? 1 : v);
+                  }}
+                  style={{ width: 80 }}
+                />
+              </div>
+
               <button
                 onClick={handleSuggest}
                 disabled={loading}
@@ -134,8 +201,10 @@ export default function UserPage() {
                           <thead>
                             <tr>
                               <th>#</th>
+                              <th>Hình</th>
                               <th>Tên món ăn</th>
-                              <th>Nguyên liệu</th>
+                              <th>Nguyên liệu (mã)</th>
+                              <th>Định lượng</th>
                               <th>Công thức</th>
                               <th>Video</th>
                             </tr>
@@ -144,24 +213,69 @@ export default function UserPage() {
                             {result.forward.map((item, i) => (
                               <tr key={i}>
                                 <td className="index">{i + 1}</td>
+                                <td className="image-cell">
+                                  {item.image ? (
+                                    <img
+                                      src={item.image}
+                                      alt={item.dish}
+                                      style={{ width: 80, height: 60, objectFit: 'cover', borderRadius: 4, cursor: 'pointer' }}
+                                      onClick={() => openModal(item.image)}
+                                    />
+                                  ) : (
+                                    <span className="text-muted">Không có</span>
+                                  )}
+                                </td>
                                 <td className="dish-name">{item.dish}</td>
                                 <td className="ingredients-cell">
                                   {item.ingredients && item.ingredients.length > 0 ? (
                                     <span className="ingredient-tags">
-                                      {item.ingredients
-                                        .map((ing) => toVietnamese(ing))
-                                        .map((ing, idx) => (
-                                          <span key={idx} className="tag">{ing}</span>
-                                        ))}
+                                      {item.ingredients.map((ing, idx) => (
+                                        <span key={idx} className="tag">{toVietnamese(ing)}</span>
+                                      ))}
                                     </span>
                                   ) : (
                                     <span className="text-muted">Không rõ</span>
                                   )}
                                 </td>
+                                <td className="quantity-cell">
+                                  {item.ingredient_amounts && Object.keys(item.ingredient_amounts).length > 0 ? (
+                                    <span className="ingredient-tags">
+                                      {Object.entries(item.ingredient_amounts).map(([code, amt], idx) => (
+                                        <span key={idx} className="tag">{toVietnamese(code)}: {amt}</span>
+                                      ))}
+                                    </span>
+                                  ) : (
+                                    <span className="text-muted">Không có định lượng</span>
+                                  )}
+                                </td>
                                 <td className="recipe-cell">
                                   <details className="recipe-details">
                                     <summary>Xem công thức</summary>
-                                    <p className="recipe-text">{item.recipe || "Không có công thức"}</p>
+                                    <div className="recipe-text">
+                                      {item.recipe ? (
+                                        typeof item.recipe === "string" ? (
+                                          <p>{item.recipe}</p>
+                                        ) : Array.isArray(item.recipe) ? (
+                                          <ol>
+                                            {item.recipe.map((step, sidx) => (
+                                              <li key={sidx}>{step}</li>
+                                            ))}
+                                          </ol>
+                                        ) : typeof item.recipe === "object" ? (
+                                          <ol>
+                                            {Object.keys(item.recipe)
+                                              .sort()
+                                              .map((k) => (
+                                                <li key={k}>{item.recipe[k]}</li>
+                                              ))}
+                                          </ol>
+                                        ) : (
+                                          <p>Không có công thức</p>
+                                        )
+                                      ) : (
+                                        <p>Không có công thức</p>
+                                      )}
+                                    </div>
                                   </details>
                                 </td>
                                 <td className="video-cell">
@@ -268,6 +382,13 @@ export default function UserPage() {
                     if (e.key === "Enter") handleBackward();
                   }}
                 />
+                <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginLeft: 8 }}>
+                  <label style={{ marginRight: 4 }}>Số người:</label>
+                  <input type="number" min={1} value={servings} onChange={(e) => {
+                    const v = parseInt(e.target.value, 10);
+                    setServings(isNaN(v) || v < 1 ? 1 : v);
+                  }} style={{ width: 80 }} />
+                </div>
                 <button
                   onClick={handleBackward}
                   className="btn btn-success"
@@ -285,6 +406,8 @@ export default function UserPage() {
                         <tr>
                           <th>Tên món ăn</th>
                           <th>Nguyên liệu cần thiết</th>
+                          <th>Định lượng</th>
+                          <th>Hình</th>                 
                           <th>Công thức</th>
                           <th>Video hướng dẫn</th>
                         </tr>
@@ -304,10 +427,52 @@ export default function UserPage() {
                                 <span className="text-muted">Không rõ</span>
                               )}
                             </td>
+                            <td className="quantity-cell">
+                              {item.ingredient_amounts && Object.keys(item.ingredient_amounts).length > 0 ? (
+                                <span className="ingredient-tags">
+                                  {Object.entries(item.ingredient_amounts).map(([code, amt], idx) => (
+                                    <span key={idx} className="tag">{toVietnamese(code)}: {amt}</span>
+                                  ))}
+                                </span>
+                              ) : (
+                                <span className="text-muted">Không có định lượng</span>
+                              )}
+                            </td>
+                            <td className="image-cell">
+                              {item.image ? (
+                                <img src={item.image} alt={item.dish} style={{ width: 80, height: 60, objectFit: 'cover', borderRadius: 4, cursor: 'pointer' }} onClick={() => openModal(item.image)} />
+                              ) : (
+                                <span className="text-muted">Không có</span>
+                              )}
+                            </td>
                             <td className="recipe-cell">
                               <details className="recipe-details">
                                 <summary>Xem công thức</summary>
-                                <p className="recipe-text">{item.recipe || "Không có công thức"}</p>
+                                <div className="recipe-text">
+                                  {item.recipe ? (
+                                    typeof item.recipe === "string" ? (
+                                      <p>{item.recipe}</p>
+                                    ) : Array.isArray(item.recipe) ? (
+                                      <ol>
+                                        {item.recipe.map((step, sidx) => (
+                                          <li key={sidx}>{step}</li>
+                                        ))}
+                                      </ol>
+                                    ) : typeof item.recipe === "object" ? (
+                                      <ol>
+                                        {Object.keys(item.recipe)
+                                          .sort()
+                                          .map((k) => (
+                                            <li key={k}>{item.recipe[k]}</li>
+                                          ))}
+                                      </ol>
+                                    ) : (
+                                      <p>Không có công thức</p>
+                                    )
+                                  ) : (
+                                    <p>Không có công thức</p>
+                                  )}
+                                </div>
                               </details>
                             </td>
                             <td className="video-cell">
@@ -339,8 +504,43 @@ export default function UserPage() {
           </section>
         )}
       </div>
+      {/* Image modal */}
+      {modalOpen && (
+        <div
+          onClick={closeModal}
+          style={{
+            position: 'fixed',
+            inset: 0,
+            background: 'rgba(0,0,0,0.6)',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            zIndex: 1000,
+          }}
+        >
+          <div onClick={(e) => e.stopPropagation()} style={{ position: 'relative' }}>
+            <img src={modalSrc} alt="preview" style={{ maxWidth: '90vw', maxHeight: '90vh', borderRadius: 6 }} />
+            <button
+              onClick={closeModal}
+              style={{
+                position: 'absolute',
+                top: -10,
+                right: -10,
+                background: '#fff',
+                border: 'none',
+                borderRadius: '50%',
+                width: 30,
+                height: 30,
+                cursor: 'pointer',
+              }}
+              aria-label="Close image preview"
+            >
+              Ư
+            </button>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
-
 

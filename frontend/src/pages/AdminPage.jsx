@@ -10,9 +10,15 @@ export default function AdminPage() {
   const [newRule, setNewRule] = useState({
     id: "",
     if: [],
+    ifText: "",
     then: "",
+    serving: 1,
+    ingredients: [
+      { name: "", amount: "", unit: "" }
+    ],
     recipe: "",
-    video: ""
+    video: "",
+    image: ""
   });
 
   useEffect(() => {
@@ -20,7 +26,18 @@ export default function AdminPage() {
       fetch("http://127.0.0.1:5000/api/rules")
         .then((res) => res.json())
         .then((data) => {
-          setRules(data.rules || []);
+          const loaded = (data.rules || []).map((r) => ({
+            id: r.id || (r.then || '').replace(/\s+/g, '_').toLowerCase(),
+            if: Array.isArray(r.if) ? r.if : (r.if ? r.if.toString().split(',').map(s=>s.trim()).filter(Boolean) : []),
+            then: r.then || r['then'] || r.name || '',
+            serving: r.serving || r.default_serving || 1,
+            ingredients: Array.isArray(r.ingredients) ? r.ingredients : (r.ingredients ? r.ingredients : []),
+            // if recipe is an object/array, stringify for editing in textarea
+            recipe: (typeof r.recipe === 'object' && r.recipe !== null) ? JSON.stringify(r.recipe, null, 2) : (r.recipe || r['recipe'] || r.description || ''),
+            video: r.video || r['video'] || '',
+            image: r.image || r['image'] || ''
+          }));
+            setRules(loaded);
           setHasChanges(false);
         })
         .catch((err) => {
@@ -39,11 +56,30 @@ export default function AdminPage() {
   };
 
   const saveChanges = async () => {
+    const tryParseJSON = (v) => {
+      if (v === undefined || v === null) return v;
+      if (typeof v !== 'string') return v;
+      const s = v.trim();
+      if (!s) return '';
+      try {
+        return JSON.parse(s);
+      } catch (_) {
+        // not JSON, return original string
+        return v;
+      }
+    };
+
     try {
+      // prepare payload: parse recipe JSON strings back into objects when possible
+      const payloadRules = rules.map((r) => ({
+        ...r,
+        recipe: tryParseJSON(r.recipe),
+      }));
+
       const response = await fetch("http://127.0.0.1:5000/api/rules", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ rules }),
+        body: JSON.stringify({ rules: payloadRules }),
       });
       
       const data = await response.json();
@@ -66,20 +102,70 @@ export default function AdminPage() {
     setHasChanges(true);
   };
 
+  const handleRuleFieldChange = (index, field, value) => {
+    const updated = [...rules];
+    updated[index][field] = value;
+    setRules(updated);
+    setHasChanges(true);
+  };
+
+  const handleIngredientChange = (ruleIndex, ingIndex, field, value) => {
+    const updated = [...rules];
+    if (!Array.isArray(updated[ruleIndex].ingredients)) updated[ruleIndex].ingredients = [];
+    updated[ruleIndex].ingredients[ingIndex] = {
+      ...(updated[ruleIndex].ingredients[ingIndex] || {}),
+      [field]: value,
+    };
+    setRules(updated);
+    setHasChanges(true);
+  };
+
+  const addIngredientToRule = (ruleIndex) => {
+    const updated = [...rules];
+    if (!Array.isArray(updated[ruleIndex].ingredients)) updated[ruleIndex].ingredients = [];
+    updated[ruleIndex].ingredients.push({ name: "", amount: "", unit: "" });
+    setRules(updated);
+    setHasChanges(true);
+  };
+
+  const removeIngredientFromRule = (ruleIndex, ingIndex) => {
+    const updated = [...rules];
+    if (!Array.isArray(updated[ruleIndex].ingredients)) return;
+    updated[ruleIndex].ingredients = updated[ruleIndex].ingredients.filter((_, i) => i !== ingIndex);
+    setRules(updated);
+    setHasChanges(true);
+  };
+
   const addRule = () => {
     if (!newRule.id.trim() || !newRule.then.trim()) {
       alert("⚠️ Vui lòng nhập ID và tên món!");
       return;
     }
-    
-    // Kiểm tra ID đã tồn tại không
+
     if (rules.some((r) => r.id === newRule.id)) {
       alert("⚠️ ID này đã tồn tại! Vui lòng sử dụng ID khác.");
       return;
     }
-    
-    setRules([...rules, newRule]);
-    setNewRule({ id: "", if: [], then: "", recipe: "", video: "" });
+
+    // ensure ingredients and if normalized
+    let normalizedIf = [];
+    if (typeof newRule.ifText === 'string' && newRule.ifText.trim()) {
+      normalizedIf = newRule.ifText.split(',').map((s) => s.trim()).filter(Boolean);
+    } else if (Array.isArray(newRule.if) && newRule.if.length > 0) {
+      normalizedIf = newRule.if;
+    } else {
+      normalizedIf = [];
+    }
+
+    const normalized = {
+      ...newRule,
+      if: normalizedIf,
+      serving: parseInt(newRule.serving, 10) || 1,
+      ingredients: Array.isArray(newRule.ingredients) && newRule.ingredients.length > 0 ? newRule.ingredients : [{ name: "", amount: "", unit: "" }],
+    };
+
+    setRules([...rules, normalized]);
+    setNewRule({ id: "", if: [], ifText: '', then: "", serving: 1, ingredients: [{ name: "", amount: "", unit: "" }], recipe: "", video: "", image: "" });
     setHasChanges(true);
   };
 
@@ -152,22 +238,93 @@ export default function AdminPage() {
               value={newRule.then}
               onChange={(e) => setNewRule({ ...newRule, then: e.target.value })}
             />
-            <input
-              placeholder="Nguyên liệu (phân tách bằng dấu phẩy: co_thit_ga, co_sa)"
-              className="input input-ingredients"
-              value={newRule.if.join(", ")}
-              onChange={(e) =>
-                setNewRule({
-                  ...newRule,
-                  if: e.target.value.split(",").map((s) => s.trim()),
-                })
-              }
-            />
+            <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
+              <label style={{ minWidth: 80 }}>Số người:</label>
+              <input
+                type="number"
+                min={1}
+                value={newRule.serving}
+                onChange={(e) => setNewRule({ ...newRule, serving: Math.max(1, parseInt(e.target.value || '1', 10)) })}
+                style={{ width: 100 }}
+              />
+            </div>
+
+            <div style={{ marginTop: 8, width: '100%' }}>
+              <label>Nguyên liệu (thêm từng nguyên liệu):</label>
+              {newRule.ingredients.map((ing, idx) => (
+                <div key={idx} style={{ display: 'flex', gap: 8, marginTop: 6, alignItems: 'center' }}>
+                  <input placeholder="Mã/nguyên liệu (ví dụ: co_thit_ga)" value={ing.name}
+                    onChange={(e) => {
+                      const copy = { ...newRule };
+                      copy.ingredients = [...copy.ingredients];
+                      copy.ingredients[idx] = { ...copy.ingredients[idx], name: e.target.value };
+                      setNewRule(copy);
+                    }}
+                    className="input" style={{ flex: 1 }} />
+                  <input placeholder="Số lượng (số)" value={ing.amount}
+                    onChange={(e) => {
+                      const copy = { ...newRule };
+                      copy.ingredients = [...copy.ingredients];
+                      copy.ingredients[idx] = { ...copy.ingredients[idx], amount: e.target.value };
+                      setNewRule(copy);
+                    }}
+                    className="input" style={{ width: 120 }} />
+                  <input placeholder="Đơn vị (ví dụ: g, muỗng)" value={ing.unit}
+                    onChange={(e) => {
+                      const copy = { ...newRule };
+                      copy.ingredients = [...copy.ingredients];
+                      copy.ingredients[idx] = { ...copy.ingredients[idx], unit: e.target.value };
+                      setNewRule(copy);
+                    }}
+                    className="input" style={{ width: 120 }} />
+                  <button className="btn btn-small" onClick={() => {
+                    const copy = { ...newRule };
+                    copy.ingredients = copy.ingredients.filter((_, i) => i !== idx);
+                    setNewRule(copy);
+                  }}>✖</button>
+                </div>
+              ))}
+              <div style={{ marginTop: 6 }}>
+                <button className="btn btn-add" onClick={() => setNewRule({ ...newRule, ingredients: [...newRule.ingredients, { name: '', amount: '', unit: '' }] })}>➕ Thêm nguyên liệu</button>
+              </div>
+            </div>
+
+            <div style={{ marginTop: 8 }}>
+              <label>Danh sách điều kiện (if) — mã nguyên liệu dùng để so khớp:</label>
+              <input
+                placeholder="co_thit_ga, co_gung"
+                className="input input-ingredients"
+                value={newRule.ifText || ''}
+                onChange={(e) =>
+                  setNewRule({
+                    ...newRule,
+                    ifText: e.target.value,
+                  })
+                }
+              />
+            </div>
+
+            <div style={{ marginTop: 8 }}>
+              <label>📖 Công thức (recipe):</label>
+              <textarea
+                className="input textarea"
+                rows={4}
+                placeholder="Mô tả các bước nấu ăn hoặc JSON array/object"
+                value={newRule.recipe || ''}
+                onChange={(e) => setNewRule({ ...newRule, recipe: e.target.value })}
+              />
+            </div>
             <input
               placeholder="Link YouTube (ví dụ: https://youtube.com/watch?v=...)"
               className="input input-video"
               value={newRule.video}
               onChange={(e) => setNewRule({ ...newRule, video: e.target.value })}
+            />
+            <input
+              placeholder="URL ảnh minh họa (image)"
+              className="input input-image"
+              value={newRule.image}
+              onChange={(e) => setNewRule({ ...newRule, image: e.target.value })}
             />
             <button onClick={addRule} className="btn btn-add">
               ➕ Thêm
@@ -218,9 +375,40 @@ export default function AdminPage() {
                   <input
                     className="input input-full"
                     value={rule.then}
-                    onChange={(e) => handleChange(index, "then", e.target.value)}
+                    onChange={(e) => handleRuleFieldChange(index, "then", e.target.value)}
                     placeholder="Gà kho gừng"
                   />
+                </div>
+
+                <div className="rule-field" style={{ display: 'flex', gap: 12, alignItems: 'center' }}>
+                  <div style={{ flex: '0 0 200px' }}>
+                    <label>🍽️ Số người mặc định (serving):</label>
+                    <input type="number" min={1} className="input" value={rule.serving || 1}
+                      onChange={(e) => handleRuleFieldChange(index, 'serving', Math.max(1, parseInt(e.target.value || '1', 10)))} />
+                  </div>
+                  <div style={{ flex: 1 }}>
+                    <label>🖼️ Ảnh minh họa (image URL):</label>
+                    <input className="input input-full" value={rule.image || ''} onChange={(e) => handleRuleFieldChange(index, 'image', e.target.value)} placeholder="https://...jpg" />
+                  </div>
+                </div>
+
+                <div className="rule-field">
+                  <label>🍲 Nguyên liệu (ingredients):</label>
+                  {Array.isArray(rule.ingredients) && rule.ingredients.length > 0 ? (
+                    rule.ingredients.map((ing, ii) => (
+                      <div key={ii} style={{ display: 'flex', gap: 8, marginTop: 6, alignItems: 'center' }}>
+                        <input className="input" placeholder="Mã/nguyên liệu" value={ing.name || ''} onChange={(e) => handleIngredientChange(index, ii, 'name', e.target.value)} style={{ flex: 1 }} />
+                        <input className="input" placeholder="Số lượng" value={ing.amount || ''} onChange={(e) => handleIngredientChange(index, ii, 'amount', e.target.value)} style={{ width: 110 }} />
+                        <input className="input" placeholder="Đơn vị" value={ing.unit || ''} onChange={(e) => handleIngredientChange(index, ii, 'unit', e.target.value)} style={{ width: 120 }} />
+                        <button className="btn btn-small" onClick={() => removeIngredientFromRule(index, ii)}>✖</button>
+                      </div>
+                    ))
+                  ) : (
+                    <p className="text-muted">Chưa có nguyên liệu</p>
+                  )}
+                  <div style={{ marginTop: 6 }}>
+                    <button className="btn btn-add" onClick={() => addIngredientToRule(index)}>➕ Thêm nguyên liệu</button>
+                  </div>
                 </div>
 
                 <div className="rule-field">
@@ -229,9 +417,7 @@ export default function AdminPage() {
                     className="input textarea"
                     rows={4}
                     value={rule.recipe || ""}
-                    onChange={(e) =>
-                      handleChange(index, "recipe", e.target.value)
-                    }
+                    onChange={(e) => handleRuleFieldChange(index, "recipe", e.target.value)}
                     placeholder="Mô tả các bước nấu ăn..."
                   />
                 </div>
@@ -241,7 +427,7 @@ export default function AdminPage() {
                   <input
                     className="input input-full"
                     value={rule.video || ""}
-                    onChange={(e) => handleChange(index, "video", e.target.value)}
+                    onChange={(e) => handleRuleFieldChange(index, "video", e.target.value)}
                     placeholder="https://www.youtube.com/watch?v=..."
                   />
                 </div>
